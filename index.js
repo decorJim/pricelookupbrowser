@@ -89,7 +89,7 @@ function addNumber(num) {
 
 function setupCatalogDownload() {
     const saveButton = document.getElementById("save-json");
-    saveButton.hidden = JSON.stringify(array) === catalogBase;
+    saveButton.disabled = false;
     saveButton.addEventListener("click", downloadCatalog);
 
 }
