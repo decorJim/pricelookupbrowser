@@ -53,10 +53,6 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.suggestion-button:hover {
-    background-color: rgb(205, 203, 203);
-}
-
 .number-shortcut-container {
     display: flex; /* Use flexbox for horizontal layout */
 }
@@ -64,7 +60,6 @@
 .number-shortcut-box {
     width: 130px; /* Adjust width as per your requirements */
     height: 130px; /* Adjust height as per your requirements */
-    background-color: lightblue; /* Just for illustration purposes */
     margin-right: 10px; /* Add some spacing between the boxes */
     font-size: 90px;
 
