@@ -36,23 +36,49 @@
 }
 
 .search-bar {
-    font-size: 50px;
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
     width: 800px;
+    min-height: 76px;
+    padding: 10px 76px 10px 22px;
+    border: 2px solid #bacce2;
+    border-radius: 18px;
+    background: #f7faff;
+    color: #17365d;
+    box-shadow: 0 3px 10px rgba(23, 54, 93, 0.08);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    font-size: 44px;
+}
+
+.search-bar::placeholder {
+    color: #526b89;
+    opacity: 1;
+}
+
+.search-bar:focus {
+    border-color: #1759a5;
+    outline: 3px solid #c7dcfb;
+    outline-offset: 2px;
+    background: #fff;
 }
 
 .clear-button {
     position: absolute;
-    right: 5px;
+    right: 12px;
     top: 50%;
     transform: translateY(-50%);
+    width: 52px;
+    height: 52px;
+    padding: 0;
     border: none;
-    background: none;
+    background: #eef4ff;
     cursor: pointer;
-    font-size: 50px;
+    font-size: 30px;
 }
 
 #suggestions-container {
-    margin-top: 24px;
+    margin-top: 48px;
     height: 800px;
     width: 800px;
     overflow-y: scroll;
