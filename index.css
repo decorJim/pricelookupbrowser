@@ -67,37 +67,6 @@
     align-items: center;
 }
 
-#github-options {
-    box-sizing: border-box;
-    width: 800px;
-    max-width: 100%;
-    margin-bottom: 1rem;
-    padding: 1rem;
-    border: 1px solid #bacce2;
-    border-radius: 12px;
-    background: #eef4ff;
-    color: #17365d;
-    font: 1.125rem system-ui, sans-serif;
-}
-
-#publish-summary {
-    cursor: pointer;
-    font-weight: 600;
-}
-
-#publish-catalog {
-    margin-top: 1rem;
-}
-
-#github-token {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 0.5rem;
-    border: 1px solid #bacce2;
-    border-radius: 0.5rem;
-    font: inherit;
-}
-
 .editor-button {
     min-height: 44px;
     padding: 0.5rem 1rem;

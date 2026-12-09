@@ -1,9 +1,9 @@
 <html>
 
   <head>
-    <script src="./index.js?v=3" type="application/javascript"></script>
+    <script src="./index.js?v=4" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=2">
+    <link rel="stylesheet" type="text/css" href="index.css?v=4">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
@@ -15,16 +15,6 @@
       <button id="add-product" type="button" class="editor-button" disabled>Add product</button>
       <button id="save-json" type="button" class="editor-button" hidden>Save JSON</button>
     </div>
-    <details id="github-options" hidden>
-        <summary id="publish-summary">Publish catalog changes</summary>
-        <form id="publish-catalog">
-            <label for="github-token">GitHub fine-grained access token</label>
-            <input id="github-token" type="password" autocomplete="off" required>
-            <p>Grant this repository Contents and Pull requests read/write access. The token is used only for this request.</p>
-            <button type="submit" class="editor-button">Create pull request</button>
-            <p id="publish-status" role="status"></p>
-        </form>
-    </details>
     <label for="name" class="label-name">items:</label>
     <div class="search-bar-container">
        <input type="text" id="search-bar" onkeyup="showSuggestions()" class="search-bar">
