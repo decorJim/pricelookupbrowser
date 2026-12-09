@@ -14,3 +14,10 @@ browser app for iphone X in safari
 
 
 - cmd shift R to erase mac cache
+
+# SETUP FOR CODEX
+on chatgpt codex -> click + -> Plugins Github then space and paste the project github link
+ask for a change then it will likely fail to access 
+to give access
+go to repo of project
+go to repo's setting -> Integrations -> Github apps -> Configure -> add the project to the Repository Access
