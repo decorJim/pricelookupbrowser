@@ -5,12 +5,8 @@
     align-items: center;
 }
 
-.title,
-.label-name {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-}
-
 .title {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
     color: #17365d;
     font-size: 76px;
     font-weight: 750;
@@ -23,16 +19,9 @@
     margin-bottom: 8px;
 }
 
-.label-name {
-    margin-bottom: 6px;
-    color: #355475;
-    font-size: 32px;
-    font-weight: 650;
-    letter-spacing: 0.02em;
-}
-
 .search-bar-container {
     position: relative;
+    margin-top: 44px;
 }
 
 .search-bar {
