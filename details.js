@@ -61,7 +61,7 @@ editor.addEventListener("submit", event => {
         gomainpage();
         return;
     }
-    editStatus.textContent = "Saved in this tab. Return to the lookup page to publish your edits together.";
+    editStatus.textContent = "Saved in this tab. Use Save JSON on the lookup page to download your catalog.";
 });
 
 function gomainpage() {
