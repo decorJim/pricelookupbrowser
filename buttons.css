@@ -1,0 +1,40 @@
+button:not(.clear-button),
+.number-shortcut-box {
+    background: #eef4ff;
+    color: #17365d;
+    border-radius: 12px;
+    box-shadow: inset 0 0 0 1px #bacce2, 0 2px 4px rgba(23, 54, 93, 0.12);
+    cursor: pointer;
+}
+
+button:not(.clear-button) {
+    border-color: transparent;
+}
+
+.number-shortcut-box {
+    display: flex;
+}
+
+.clear-button {
+    color: #355475;
+    border-radius: 10px;
+}
+
+@media (hover: hover) {
+    button:not(.clear-button):hover,
+    .clear-button:hover,
+    .number-shortcut-box:hover {
+        background: #dceaff;
+    }
+}
+
+button:not(.clear-button):active,
+.clear-button:active,
+.number-shortcut-box:active {
+    background: #c7dcfb;
+}
+
+button:focus-visible {
+    outline: 3px solid #1759a5;
+    outline-offset: -4px;
+}
