@@ -122,3 +122,8 @@ body {
     font-size: 36px;
     font-weight: 600;
 }
+
+.number-shortcut-box[aria-pressed="true"] {
+    outline: 3px solid #1759a5;
+    outline-offset: -4px;
+}

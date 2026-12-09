@@ -1,9 +1,9 @@
 <html>
 
   <head>
-    <script src="./index.js?v=4" type="application/javascript"></script>
+    <script src="./index.js?v=5" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=20">
+    <link rel="stylesheet" type="text/css" href="index.css?v=21">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
@@ -15,18 +15,18 @@
       <button id="save-json" type="button" class="editor-button" hidden>Save JSON</button>
     </div>
     <div class="search-bar-container">
-       <input type="text" id="search-bar" aria-label="Search products" placeholder="Search products" onkeyup="showSuggestions()" class="search-bar">
+       <input type="text" id="search-bar" aria-label="Search by product name" placeholder="Search by product name" oninput="showSuggestions()" class="search-bar">
        <button id="clear-button" type="button" aria-label="Clear search" class="clear-button" onclick="resetContent()">&#x2716;</button>
     </div>
     <div id="suggestions-container">
       <div id="suggestions"></div>
     </div>
     <div class="number-shortcut-container">
-      <div class="number-shortcut-box" onclick="addNumber('1c')">1c</div>
-      <div class="number-shortcut-box" onclick="addNumber('2c')">2c</div>
-      <div class="number-shortcut-box" onclick="addNumber('4c')">4c</div>
-      <div class="number-shortcut-box" onclick="addNumber('6c')">6c</div>
-      <div class="number-shortcut-box" onclick="addNumber('12c')">12c</div>
+      <button type="button" class="number-shortcut-box" data-package-prefix="1c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">1c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="2c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">2c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="4c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">4c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="6c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">6c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="12c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">12c</button>
     </div>
     
   </body>

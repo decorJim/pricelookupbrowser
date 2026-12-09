@@ -1,5 +1,5 @@
 var array=[];
-var searchText="";
+let packagePrefix = "";
 
 var catalogBase;
 
@@ -32,10 +32,8 @@ function getItems() {
         const suggestionContainer = document.getElementById("suggestions");
         for (let i = 0; i < array.length; i++) {
             const button = document.createElement("button");
-            button.textContent = array[i].id;
-            if (array[i].id.includes(button.textContent)) {
-                button.classList.add('suggestion-button');
-            }
+            button.textContent = array[i].name?.trim() || array[i].id;
+            button.classList.add("suggestion-button");
             button.addEventListener('click',()=>{
                 console.log(`${button.textContent} button clicked`)
                 sessionStorage.setItem("catalogDraft", JSON.stringify({ base: catalogBase, products: array }));
@@ -44,22 +42,19 @@ function getItems() {
             })
             suggestionContainer.appendChild(button);
         }
+        showSuggestions();
     })
 }
 
 function showSuggestions() {
-    const suggestionContainer = document.getElementById("suggestions");
-    searchText = document.getElementById("search-bar").value.toLowerCase();
-    const buttons = suggestionContainer.getElementsByTagName("button");
+    const query = document.getElementById("search-bar").value.trim().toLowerCase();
+    const buttons = document.getElementById("suggestions").getElementsByTagName("button");
 
     for (let i = 0; i < buttons.length; i++) {
-          const button = buttons[i];
-          const buttonText = button.textContent.toLowerCase();
-          if (buttonText.includes(searchText)) {
-            button.style.display = "block";
-          } else {
-            button.style.display = "none";
-          }
+        const product = array[i];
+        const nameMatches = (product.name ?? "").toLowerCase().includes(query);
+        const packageMatches = !packagePrefix || product.id.toLowerCase().split(/\s+/, 1)[0] === packagePrefix;
+        buttons[i].style.display = nameMatches && packageMatches ? "" : "none";
     }
 }
 
@@ -69,22 +64,16 @@ function secretPage() {
 }
 
 function resetContent() {
-    searchText="";
-    document.getElementById("search-bar").value="";
-    const suggestionContainer = document.getElementById("suggestions");
-    const buttons = suggestionContainer.getElementsByTagName("button");
-    console.log(buttons.length);
-    console.log(array.length);
-    for(let i=0;i<buttons.length;i++) {
-        buttons[i].style.display = "block";
-    }
+    document.getElementById("search-bar").value = "";
+    addNumber("");
 }
 
-function addNumber(num) {
-    searchText+=num+"";
-    document.getElementById("search-bar").value=searchText;
+function addNumber(prefix) {
+    packagePrefix = packagePrefix === prefix ? "" : prefix;
+    for (const button of document.querySelectorAll("[data-package-prefix]")) {
+        button.setAttribute("aria-pressed", String(button.dataset.packagePrefix === packagePrefix));
+    }
     showSuggestions();
-    console.log(searchText);
 }
 
 function setupCatalogDownload() {
