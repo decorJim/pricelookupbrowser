@@ -12,36 +12,50 @@
         <main class="detail-container">
             <button type="button" class="back-button" onclick="gomainpage()">← Back</button>
             <h1>Product details</h1>
-            <dl class="detail-grid">
-                <div class="detail-card detail-card--name">
-                    <dt>Name</dt>
-                    <dd id="name">—</dd>
-                </div>
-                <div class="detail-card detail-card--price">
-                    <dt>Price</dt>
-                    <dd id="price">—</dd>
-                </div>
-                <div class="detail-card">
-                    <dt>Tax</dt>
-                    <dd id="taxe">—</dd>
-                </div>
-                <div class="detail-card">
-                    <dt>ID</dt>
-                    <dd id="id">—</dd>
-                </div>
-                <div class="detail-card">
-                    <dt>Category</dt>
-                    <dd id="category">—</dd>
-                </div>
-                <div class="detail-card">
-                    <dt>Number</dt>
-                    <dd id="num">—</dd>
-                </div>
-                <div class="detail-card">
-                    <dt>Product</dt>
-                    <dd id="product">—</dd>
-                </div>
-            </dl>
+            <p id="edit-status" role="status"></p>
+            <form id="edit-product" hidden>
+                <dl class="detail-grid">
+                    <div class="detail-card detail-card--name">
+                        <dt><label for="name">Name</label></dt>
+                        <dd><input id="name" name="name" type="text"></dd>
+                    </div>
+                    <div class="detail-card detail-card--price">
+                        <dt><label for="price">Price</label></dt>
+                        <dd><input id="price" name="price" type="number" min="0" step="any" required></dd>
+                    </div>
+                    <div class="detail-card">
+                        <dt><label for="taxe">Tax</label></dt>
+                        <dd><input id="taxe" name="taxe" type="checkbox"></dd>
+                    </div>
+                    <div class="detail-card">
+                        <dt><label for="id">ID</label></dt>
+                        <dd><input id="id" name="id" type="text" required></dd>
+                    </div>
+                    <div class="detail-card">
+                        <dt><label for="category">Category</label></dt>
+                        <dd><input id="category" name="category" type="text"></dd>
+                    </div>
+                    <div class="detail-card">
+                        <dt><label for="num">Number</label></dt>
+                        <dd><input id="num" name="num" type="number" min="0" step="1" required></dd>
+                    </div>
+                    <div class="detail-card">
+                        <dt><label for="product">Product</label></dt>
+                        <dd><input id="product" name="product" type="text"></dd>
+                    </div>
+                </dl>
+                <button type="submit" class="editor-button">Save in this tab</button>
+            </form>
+            <details id="github-options" hidden>
+                <summary>Publish catalog changes</summary>
+                <form id="publish-catalog">
+                    <label for="github-token">GitHub fine-grained access token</label>
+                    <input id="github-token" type="password" autocomplete="off" required>
+                    <p>Grant this repository Contents and Pull requests read/write access. The token is used only for this request.</p>
+                    <button type="submit" class="editor-button">Create pull request</button>
+                    <p id="publish-status" role="status"></p>
+                </form>
+            </details>
         </main>
     </body>
 </html>
