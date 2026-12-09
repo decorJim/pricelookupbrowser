@@ -1,3 +1,4 @@
+const addingProduct = new URLSearchParams(window.location.search).has("new");
 const editor = document.getElementById("edit-product");
 const editStatus = document.getElementById("edit-status");
 
@@ -8,13 +9,20 @@ function normalizedId(id) {
 function getDetails() {
     const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
     const selection = sessionStorage.getItem("selectedProductIndex");
-    const product = selection === null ? null : draft?.products[Number(selection)];
+    const product = addingProduct
+        ? draft && { id: "", name: "", num: "", category: "", product: "", price: "", taxe: false }
+        : selection === null ? null : draft?.products[Number(selection)];
     if (!product) {
         editStatus.textContent = "Go back and select a product to edit.";
         return;
     }
 
     editor.hidden = false;
+    if (addingProduct) {
+        document.title = "Add product";
+        document.getElementById("details-title").textContent = "Add product";
+        editor.querySelector("button[type=submit]").textContent = "Add to catalog";
+    }
     for (const input of editor.querySelectorAll("input")) {
         if (input.type === "checkbox") {
             input.checked = product[input.name];
@@ -27,7 +35,9 @@ function getDetails() {
 editor.addEventListener("submit", event => {
     event.preventDefault();
     const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
-    const selected = Number(sessionStorage.getItem("selectedProductIndex"));
+    const selected = addingProduct
+        ? draft.products.length
+        : Number(sessionStorage.getItem("selectedProductIndex"));
     const product = { ...draft.products[selected] };
     for (const input of editor.querySelectorAll("input")) {
         if (input.type === "checkbox") {
@@ -47,6 +57,10 @@ editor.addEventListener("submit", event => {
 
     draft.products[selected] = product;
     sessionStorage.setItem("catalogDraft", JSON.stringify(draft));
+    if (addingProduct) {
+        gomainpage();
+        return;
+    }
     editStatus.textContent = "Saved in this tab. Return to the lookup page to publish your edits together.";
 });
 
