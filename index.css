@@ -92,7 +92,8 @@
 }
 
 .number-shortcut-container {
-    display: flex; /* Use flexbox for horizontal layout */
+    display: flex;
+    margin-top: 48px;
 }
   
 .number-shortcut-box {
