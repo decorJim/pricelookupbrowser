@@ -75,3 +75,38 @@ body {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+.detail-card input:not([type="checkbox"]),
+#github-token {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 0.5rem;
+    border: 1px solid #bacce2;
+    border-radius: 0.5rem;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+}
+
+.detail-card input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0.25rem 0;
+}
+
+.editor-button {
+    min-height: 44px;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+#github-options {
+    margin-top: 1.5rem;
+}
+
+#publish-catalog {
+    margin-top: 1rem;
+}
