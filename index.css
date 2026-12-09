@@ -17,30 +17,14 @@ body {
     letter-spacing: -0.045em;
     line-height: 1.1;
     margin: 0 0 32px;
-    text-shadow: 0 -1px 0 #fff, 0 2px 0 #a9bedb, 0 5px 10px rgba(23, 54, 93, 0.22);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    .title {
-        animation: title-bump 480ms ease-out;
-        transition: transform 160ms ease-out;
-    }
-
-    @media (hover: hover) {
-        .title:hover {
-            transform: translateY(-4px);
-        }
-    }
-}
-
-@keyframes title-bump {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    45% {
-        transform: translateY(-8px);
-    }
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 14px 26px;
+    border: 1px solid #cfdbeb;
+    border-radius: 20px;
+    background: #f9fbff;
+    box-shadow: 0 5px 0 #dbe5f2, 0 10px 20px rgba(23, 54, 93, 0.14);
+    text-align: center;
 }
 
 .catalog-actions {
