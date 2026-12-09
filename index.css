@@ -7,6 +7,11 @@
 
 .title {
     font-size: 80px;
+    margin: 0 0 12px;
+}
+
+.catalog-actions {
+    margin-bottom: 8px;
 }
 
 .label-name {
@@ -34,6 +39,7 @@
 }
 
 #suggestions-container {
+    margin-top: 24px;
     height: 800px;
     width: 800px;
     overflow-y: scroll;
