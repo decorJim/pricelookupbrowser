@@ -3,7 +3,7 @@
   <head>
     <script src="./index.js?v=4" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=6">
+    <link rel="stylesheet" type="text/css" href="index.css?v=7">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
@@ -16,8 +16,8 @@
     </div>
     <label for="search-bar" class="label-name">Items</label>
     <div class="search-bar-container">
-       <input type="text" id="search-bar" onkeyup="showSuggestions()" class="search-bar">
-       <button id="clear-button" class="clear-button" onclick="resetContent()">&#x2716;</button>
+       <input type="text" id="search-bar" placeholder="Search products" onkeyup="showSuggestions()" class="search-bar">
+       <button id="clear-button" type="button" aria-label="Clear search" class="clear-button" onclick="resetContent()">&#x2716;</button>
     </div>
     <div id="suggestions-container">
       <div id="suggestions"></div>
