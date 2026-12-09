@@ -1,33 +1,47 @@
-<html>
+<!doctype html>
+<html lang="en">
     <head>
-        <title>Details</title>
-        <link rel="stylesheet" type="text/css" href="details.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Product details</title>
+        <link rel="stylesheet" href="details.css">
         <link rel="stylesheet" href="buttons.css">
-        <script src="./details.js"></script>
+        <script src="details.js" defer></script>
     </head>
-    <body onload="getDetails()" class="container">
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <button onclick="gomainpage()" class="back-button">back</button>
-        <br>
-        <br>
-        <div class="detail-container">
-           <div id="id" class="id"></div>
-           <br>
-           <div id="name" class="name"></div>
-           <br>
-           <div id="price" class="price"></div>
-           <br>
-           <div id="taxe" class="taxe"></div>
-           <br>
-           <div id="category" class="category"></div>
-           <br>
-           <div id="num" class="num"></div>
-           <br>
-           <div id="product" class="product"></div>
-        </div>
+    <body>
+        <main class="detail-container">
+            <button type="button" class="back-button" onclick="gomainpage()">← Back</button>
+            <h1>Product details</h1>
+            <dl class="detail-grid">
+                <div class="detail-card detail-card--name">
+                    <dt>Name</dt>
+                    <dd id="name">—</dd>
+                </div>
+                <div class="detail-card detail-card--price">
+                    <dt>Price</dt>
+                    <dd id="price">—</dd>
+                </div>
+                <div class="detail-card">
+                    <dt>Tax</dt>
+                    <dd id="taxe">—</dd>
+                </div>
+                <div class="detail-card">
+                    <dt>ID</dt>
+                    <dd id="id">—</dd>
+                </div>
+                <div class="detail-card">
+                    <dt>Category</dt>
+                    <dd id="category">—</dd>
+                </div>
+                <div class="detail-card">
+                    <dt>Number</dt>
+                    <dd id="num">—</dd>
+                </div>
+                <div class="detail-card">
+                    <dt>Product</dt>
+                    <dd id="product">—</dd>
+                </div>
+            </dl>
+        </main>
     </body>
 </html>
