@@ -17,14 +17,7 @@ body {
     letter-spacing: -0.045em;
     line-height: 1.1;
     margin: 0 0 32px;
-    box-sizing: border-box;
-    max-width: 100%;
-    padding: 14px 26px;
-    border: 1px solid #cfdbeb;
-    border-radius: 20px;
-    background: #f9fbff;
-    box-shadow: 0 5px 0 #dbe5f2, 0 10px 20px rgba(23, 54, 93, 0.14);
-    text-align: center;
+    text-shadow: 0 2px 0 #b6c8df, 0 5px 10px rgba(23, 54, 93, 0.2);
 }
 
 .catalog-actions {
