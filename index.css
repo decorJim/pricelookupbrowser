@@ -1,3 +1,7 @@
+body {
+    background-color: #f3f6fc;
+}
+
 .container {
     display: flex;
     flex-direction: column;
