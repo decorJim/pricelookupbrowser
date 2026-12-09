@@ -1,5 +1,4 @@
 var array=[];
-let packagePrefix = "";
 
 var catalogBase;
 
@@ -46,14 +45,30 @@ function getItems() {
     })
 }
 
+function getSearchTerms() {
+    const query = document.getElementById("search-bar").value.trim();
+    const firstWord = query.split(/\s+/, 1)[0].toLowerCase();
+    const shortcuts = document.querySelectorAll("[data-package-prefix]");
+    const prefix = Array.from(shortcuts).some(button => button.dataset.packagePrefix === firstWord)
+        ? firstWord
+        : "";
+    const name = prefix ? query.slice(prefix.length).trimStart() : query;
+    return { prefix, name };
+}
+
 function showSuggestions() {
-    const query = document.getElementById("search-bar").value.trim().toLowerCase();
+    const { prefix, name } = getSearchTerms();
+    const query = name.toLowerCase();
+    for (const button of document.querySelectorAll("[data-package-prefix]")) {
+        button.setAttribute("aria-pressed", String(button.dataset.packagePrefix === prefix));
+    }
+
     const buttons = document.getElementById("suggestions").getElementsByTagName("button");
 
     for (let i = 0; i < buttons.length; i++) {
         const product = array[i];
         const nameMatches = (product.name ?? "").toLowerCase().includes(query);
-        const packageMatches = !packagePrefix || product.id.toLowerCase().split(/\s+/, 1)[0] === packagePrefix;
+        const packageMatches = !prefix || product.id.toLowerCase().split(/\s+/, 1)[0] === prefix;
         buttons[i].style.display = nameMatches && packageMatches ? "" : "none";
     }
 }
@@ -65,14 +80,14 @@ function secretPage() {
 
 function resetContent() {
     document.getElementById("search-bar").value = "";
-    addNumber("");
+    showSuggestions();
 }
 
 function addNumber(prefix) {
-    packagePrefix = packagePrefix === prefix ? "" : prefix;
-    for (const button of document.querySelectorAll("[data-package-prefix]")) {
-        button.setAttribute("aria-pressed", String(button.dataset.packagePrefix === packagePrefix));
-    }
+    const searchBar = document.getElementById("search-bar");
+    const current = getSearchTerms();
+    searchBar.value = current.prefix === prefix ? current.name : `${prefix} ${current.name}`;
+    searchBar.focus();
     showSuggestions();
 }
 
