@@ -1,6 +1,7 @@
 const addingProduct = new URLSearchParams(window.location.search).has("new");
 const editor = document.getElementById("edit-product");
 const editStatus = document.getElementById("edit-status");
+const deleteButton = document.getElementById("delete-product");
 
 function normalizedId(id) {
     return id.trim().toLowerCase();
@@ -18,6 +19,7 @@ function getDetails() {
     }
 
     editor.hidden = false;
+    deleteButton.hidden = addingProduct;
     if (addingProduct) {
         document.title = "Add product";
         document.getElementById("details-title").textContent = "Add product";
@@ -62,6 +64,25 @@ editor.addEventListener("submit", event => {
         return;
     }
     editStatus.textContent = "Saved in this tab. Use Save JSON on the lookup page to download your catalog.";
+});
+
+deleteButton.addEventListener("click", () => {
+    const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
+    const selection = sessionStorage.getItem("selectedProductIndex");
+    const index = Number(selection);
+    const product = selection === null ? null : draft?.products[index];
+    if (addingProduct || !product) {
+        return;
+    }
+
+    if (!window.confirm('Delete "' + product.id + '" from this catalog? The deletion will be included when you use Save JSON.')) {
+        return;
+    }
+
+    draft.products.splice(index, 1);
+    sessionStorage.setItem("catalogDraft", JSON.stringify(draft));
+    sessionStorage.removeItem("selectedProductIndex");
+    window.location.replace("index.html");
 });
 
 function gomainpage() {
