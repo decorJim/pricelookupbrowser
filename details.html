@@ -4,9 +4,9 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Product details</title>
-        <link rel="stylesheet" href="details.css">
+        <link rel="stylesheet" href="details.css?v=2">
         <link rel="stylesheet" href="buttons.css">
-        <script src="details.js" defer></script>
+        <script src="details.js?v=2" defer></script>
     </head>
     <body>
         <main class="detail-container">
@@ -46,16 +46,6 @@
                 </dl>
                 <button type="submit" class="editor-button">Save in this tab</button>
             </form>
-            <details id="github-options" hidden>
-                <summary>Publish catalog changes</summary>
-                <form id="publish-catalog">
-                    <label for="github-token">GitHub fine-grained access token</label>
-                    <input id="github-token" type="password" autocomplete="off" required>
-                    <p>Grant this repository Contents and Pull requests read/write access. The token is used only for this request.</p>
-                    <button type="submit" class="editor-button">Create pull request</button>
-                    <p id="publish-status" role="status"></p>
-                </form>
-            </details>
         </main>
     </body>
 </html>
