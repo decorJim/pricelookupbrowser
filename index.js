@@ -1,26 +1,23 @@
 var array=[];
 var searchText="";
 
-const baseURL="https://www.dep16pricelookupserv.net/";
+var catalogBase;
 
-function getArray() {
-    /*
-    return fetch(baseURL.concat('data'))
-    .then(response => response.json())
-    .then(data => {
-        console.log(data);
-        data.forEach(element => {
-            array.push(element);
-        });
-    })
-    .catch(error => console.error(error));
-    */
-   
-   return fetch('temp.json').then(response=>response.json()).then(data=>{
-     data.forEach(element=>{
-        array.push(element);
-     })
-   })
+async function getArray() {
+    const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
+    if (draft && JSON.stringify(draft.products) !== draft.base) {
+        catalogBase = draft.base;
+        array = draft.products;
+        return;
+    }
+
+    const response = await fetch("temp.json", { cache: "no-cache" });
+    if (!response.ok) {
+        throw new Error("Could not load the product catalog.");
+    }
+
+    array = await response.json();
+    catalogBase = JSON.stringify(array);
 }
 
 function getItems() {
@@ -34,7 +31,8 @@ function getItems() {
             }
             button.addEventListener('click',()=>{
                 console.log(`${button.textContent} button clicked`)
-                sessionStorage.setItem('product', JSON.stringify(array[i]));
+                sessionStorage.setItem("catalogDraft", JSON.stringify({ base: catalogBase, products: array }));
+                sessionStorage.setItem("selectedProductIndex", String(i));
                 window.location.href = 'details.html';
             })
             suggestionContainer.appendChild(button);
