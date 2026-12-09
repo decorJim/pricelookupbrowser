@@ -96,14 +96,19 @@
     margin-top: 48px;
 }
   
-.number-shortcut-box {
-    width: 130px; /* Adjust width as per your requirements */
-    height: 130px; /* Adjust height as per your requirements */
-    margin-right: 10px; /* Add some spacing between the boxes */
-    font-size: 90px;
-
-    justify-content: center; /* Center content horizontally */
+.number-shortcut-container .number-shortcut-box {
+    box-sizing: border-box;
+    width: 130px;
+    height: 130px;
+    margin-right: 10px;
+    padding: 12px;
+    justify-content: center;
     align-items: center;
+    font-family: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
 }
 
 .catalog-actions .editor-button {
