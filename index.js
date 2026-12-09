@@ -23,6 +23,12 @@ async function getArray() {
 function getItems() {
     this.getArray().then(()=>{
         setupCatalogPublishing();
+        const addButton = document.getElementById("add-product");
+        addButton.addEventListener("click", () => {
+            sessionStorage.setItem("catalogDraft", JSON.stringify({ base: catalogBase, products: array }));
+            window.location.href = "details.html?new";
+        });
+        addButton.disabled = false;
         const suggestionContainer = document.getElementById("suggestions");
         for (let i = 0; i < array.length; i++) {
             const button = document.createElement("button");
@@ -86,11 +92,26 @@ const repository = "decorJim/pricelookupbrowser";
 function setupCatalogPublishing() {
     const original = JSON.parse(catalogBase);
     const count = array.filter((product, index) => JSON.stringify(product) !== JSON.stringify(original[index])).length;
+    const saveButton = document.getElementById("save-json");
+    saveButton.hidden = count === 0;
+    saveButton.addEventListener("click", downloadCatalog);
     const options = document.getElementById("github-options");
     options.hidden = count === 0;
     document.getElementById("publish-summary").textContent =
-        "Publish " + count + (count === 1 ? " edited product" : " edited products");
+        "Publish " + count + (count === 1 ? " changed product" : " edited products");
     document.getElementById("publish-catalog").addEventListener("submit", publishCatalog);
+}
+
+function downloadCatalog() {
+    const contents = JSON.stringify(array, null, 2) + "\n";
+    const url = URL.createObjectURL(new Blob([contents], { type: "application/json" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "temp.json";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
 }
 
 function decodeCatalog(file) {
