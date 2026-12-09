@@ -16,6 +16,10 @@
 }
 
 .catalog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
     margin-bottom: 8px;
 }
 
@@ -101,9 +105,9 @@
     align-items: center;
 }
 
-.editor-button {
-    min-height: 44px;
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
+.catalog-actions .editor-button {
+    min-height: 100px;
+    padding: 12px 32px;
+    font-size: 36px;
     font-weight: 600;
 }
