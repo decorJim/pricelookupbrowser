@@ -3,19 +3,18 @@
   <head>
     <script src="./index.js?v=4" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=4">
+    <link rel="stylesheet" type="text/css" href="index.css?v=5">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
 
   <body onload="getItems()" class="container">
     <h1 id="title" class="title" onclick="secretPage()">Welcome !</h1>
-    <br>
-    <div>
+    <div class="catalog-actions">
       <button id="add-product" type="button" class="editor-button" disabled>Add product</button>
       <button id="save-json" type="button" class="editor-button" hidden>Save JSON</button>
     </div>
-    <label for="name" class="label-name">items:</label>
+    <label for="search-bar" class="label-name">items:</label>
     <div class="search-bar-container">
        <input type="text" id="search-bar" onkeyup="showSuggestions()" class="search-bar">
        <button id="clear-button" class="clear-button" onclick="resetContent()">&#x2716;</button>
