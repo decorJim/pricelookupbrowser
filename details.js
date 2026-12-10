@@ -1,5 +1,6 @@
 const addingProduct = new URLSearchParams(window.location.search).has("new");
 const editor = document.getElementById("edit-product");
+const editActions = document.getElementById("edit-actions");
 const editStatus = document.getElementById("edit-status");
 const deleteButton = document.getElementById("delete-product");
 
@@ -19,11 +20,12 @@ function getDetails() {
     }
 
     editor.hidden = false;
+    editActions.hidden = false;
     deleteButton.hidden = addingProduct;
     if (addingProduct) {
         document.title = "Add product";
         document.getElementById("details-title").textContent = "Add product";
-        editor.querySelector("button[type=submit]").textContent = "Add to catalog";
+        editActions.querySelector("button[type=submit]").textContent = "Add to catalog";
     }
     for (const input of editor.querySelectorAll("input")) {
         if (input.type === "checkbox") {
