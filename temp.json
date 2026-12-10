@@ -1,7 +1,7 @@
 [
    {
-          "id":"1c blue ribbon 355ml",
-          "name":"1c blue ribbon 355ml",
+          "id":"blue ribbon 355ml 1c",
+          "name":"blue ribbon 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -9,8 +9,8 @@
           "taxe":true
    },
    {
-          "id":"1c busch ice 355ml",
-          "name":"1c busch ice 355ml",
+          "id":"busch ice 355ml 1c",
+          "name":"busch ice 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -18,8 +18,8 @@
           "taxe":true
    },
    {
-          "id":"1c busch 355ml",
-          "name":"1c busch 355ml",
+          "id":"busch 355ml 1c",
+          "name":"busch 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -27,8 +27,8 @@
           "taxe":true
    },
    {
-          "id":"1c bleue dry 355ml",
-          "name":"1c bleue dry 355ml",
+          "id":"bleue dry 355ml 1c",
+          "name":"bleue dry 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -36,8 +36,8 @@
           "taxe":true
    },
    {
-          "id":"1c black label 355ml",
-          "name":"1c black label 355ml",
+          "id":"black label 355ml 1c",
+          "name":"black label 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -45,8 +45,8 @@
           "taxe":true
    },
    {
-          "id":"1c cors light 355ml",
-          "name":"1c cors light 355ml",
+          "id":"cors light 355ml 1c",
+          "name":"cors light 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -54,8 +54,8 @@
           "taxe":true
    },
    {
-          "id":"1c molson dry 355ml",
-          "name":"1c molson dry 355ml",
+          "id":"molson dry 355ml 1c",
+          "name":"molson dry 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -63,8 +63,8 @@
           "taxe":true
    },
    {
-          "id":"1c export 355ml",
-          "name":"1c export 355ml",
+          "id":"export 355ml 1c",
+          "name":"export 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -72,8 +72,8 @@
           "taxe":true
    },
    {
-          "id":"1c budlight 355ml",
-          "name":"1c budlight 355ml",
+          "id":"budlight 355ml 1c",
+          "name":"budlight 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -81,8 +81,8 @@
           "taxe":true
    },
    {
-          "id":"1c bleue 355ml",
-          "name":"1c bleue 355ml",
+          "id":"bleue 355ml 1c",
+          "name":"bleue 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -90,8 +90,8 @@
           "taxe":true
     },
     {
-          "id":"1c budweiser 355ml",
-          "name":"1c budweiser 355ml",
+          "id":"budweiser 355ml 1c",
+          "name":"budweiser 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -99,8 +99,8 @@
           "taxe":true
        },
        {
-          "id":"1c budweiser sans alcool 355ml",
-          "name":"1c budweiser sans alcool 355ml",
+          "id":"budweiser sans alcool 355ml 1c",
+          "name":"budweiser sans alcool 355ml 1c",
           "num":1,
           "category":"1 canette 16",
           "product":"beer",
@@ -108,8 +108,8 @@
           "taxe":true
        },
        {
-           "id":"1c corona 355ml",
-           "name":"1c corona 355ml",
+           "id":"corona 355ml 1c",
+           "name":"corona 355ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"beer",
@@ -117,8 +117,8 @@
            "taxe":true
         },
         {
-           "id":"1c heneiken 355ml",
-           "name":"1c heneiken 355ml",
+           "id":"heneiken 355ml 1c",
+           "name":"heneiken 355ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"beer",
@@ -126,8 +126,8 @@
            "taxe":true
         },
         {
-           "id":"1c blue ribbon 473ml",
-           "name":"1c blue ribbon 473ml",
+           "id":"blue ribbon 473ml 1c",
+           "name":"blue ribbon 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -135,8 +135,8 @@
            "taxe":true
         },
         {
-           "id":"1c budweiser 473ml",
-           "name":"1c budweiser 473ml",
+           "id":"budweiser 473ml 1c",
+           "name":"budweiser 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -144,8 +144,8 @@
            "taxe":true
         },
         {
-           "id":"1c budlight 473ml",
-           "name":"1c budlight 473ml",
+           "id":"budlight 473ml 1c",
+           "name":"budlight 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -153,8 +153,8 @@
            "taxe":true
         },
         {
-           "id":"1c stella artois 473ml",
-           "name":"1c stella artois 473ml",
+           "id":"stella artois 473ml 1c",
+           "name":"stella artois 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -162,8 +162,8 @@
            "taxe":true
         },
         {
-           "id":"1c hoegaarden 473ml",
-           "name":"1c hoegaarden 473ml",
+           "id":"hoegaarden 473ml 1c",
+           "name":"hoegaarden 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -171,8 +171,8 @@
            "taxe":true
         },
         {
-           "id":"1c corona 473ml",
-           "name":"1c corona 473ml",
+           "id":"corona 473ml 1c",
+           "name":"corona 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -180,8 +180,8 @@
            "taxe":true
         },
         {
-           "id":"1c ipa 473ml",
-           "name":"1c ipa 473ml",
+           "id":"ipa 473ml 1c",
+           "name":"ipa 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -189,8 +189,8 @@
            "taxe":true
         },
         {
-           "id":"1c lacroix 473ml",
-           "name":"1c lacroix 473ml",
+           "id":"lacroix 473ml 1c",
+           "name":"lacroix 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -198,8 +198,8 @@
            "taxe":true
         },
         {
-           "id":"1c heneiken 500ml",
-           "name":"1c heneiken 500ml",
+           "id":"heneiken 500ml 1c",
+           "name":"heneiken 500ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -207,8 +207,8 @@
            "taxe":true
         },
         {
-           "id":"1c grolsch 500ml",
-           "name":"1c grolsch 500ml",
+           "id":"grolsch 500ml 1c",
+           "name":"grolsch 500ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -216,8 +216,8 @@
            "taxe":true
         },
         {
-           "id":"1c beach day every day 473ml",
-           "name":"1c beach day every day 473ml",
+           "id":"beach day every day 473ml 1c",
+           "name":"beach day every day 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -225,8 +225,8 @@
            "taxe":true
         },
         {
-           "id":"1c smirnoff 473ml",
-           "name":"1c smirnoff 473ml",
+           "id":"smirnoff 473ml 1c",
+           "name":"smirnoff 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -234,8 +234,8 @@
            "taxe":true
         },
         {
-           "id":"1c fizzy 473ml",
-           "name":"1c fizzy 473ml",
+           "id":"fizzy 473ml 1c",
+           "name":"fizzy 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -243,8 +243,8 @@
            "taxe":true
         },
         {
-           "id":"1c bleue dry 740ml",
-           "name":"1c bleue dry 740ml",
+           "id":"bleue dry 740ml 1c",
+           "name":"bleue dry 740ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -252,8 +252,8 @@
            "taxe":true
         },
         {
-           "id":"2c bleue dry 740ml",
-           "name":"2c bleue dry 740ml",
+           "id":"bleue dry 740ml 2c",
+           "name":"bleue dry 740ml 2c",
            "num":2,
            "category":"2 canette 18",
            "product":"beer",
@@ -261,8 +261,8 @@
            "taxe":true
         },
         {
-           "id":"1c budweiser 740ml",
-           "name":"1c budweiser 740ml",
+           "id":"budweiser 740ml 1c",
+           "name":"budweiser 740ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -270,8 +270,8 @@
            "taxe":true
         },
         {
-           "id":"2c budweiser 740ml",
-           "name":"2c budweiser 740ml",
+           "id":"budweiser 740ml 2c",
+           "name":"budweiser 740ml 2c",
            "num":2,
            "category":"2 canette 18",
            "product":"beer",
@@ -279,8 +279,8 @@
            "taxe":true
         },
         {
-           "id":"1c busch 740ml",
-           "name":"1c busch 740ml",
+           "id":"busch 740ml 1c",
+           "name":"busch 740ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"beer",
@@ -288,8 +288,8 @@
            "taxe":true
         },
         {
-           "id":"2c busch 740ml",
-           "name":"2c busch 740ml",
+           "id":"busch 740ml 2c",
+           "name":"busch 740ml 2c",
            "num":1,
            "category":"2 canette 18",
            "product":"beer",
@@ -300,8 +300,8 @@
         
         
         {
-           "id":"4c blue ribbon 473ml",
-           "name":"4c blue ribbon 473ml",
+           "id":"blue ribbon 473ml 4c",
+           "name":"blue ribbon 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -309,8 +309,8 @@
            "taxe":true
         },
         {
-           "id":"4c stella artois 473ml",
-           "name":"4c stella artois 473ml",
+           "id":"stella artois 473ml 4c",
+           "name":"stella artois 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -318,8 +318,8 @@
            "taxe":true
         },
         {
-           "id":"4c corona 473ml",
-           "name":"4c corona 473ml",
+           "id":"corona 473ml 4c",
+           "name":"corona 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -327,8 +327,8 @@
            "taxe":true
         },
         {
-           "id":"4c hoegaarden 473ml",
-           "name":"4c hoegaarden 473ml",
+           "id":"hoegaarden 473ml 4c",
+           "name":"hoegaarden 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -336,8 +336,8 @@
            "taxe":true
         },
         {
-           "id":"4c ipa 473ml",
-           "name":"4c ipa 473ml",
+           "id":"ipa 473ml 4c",
+           "name":"ipa 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -345,8 +345,8 @@
            "taxe":true
         },
         {
-           "id":"4c brise du lac archibald 473ml",
-           "name":"4c brise du lac archibald 473ml",
+           "id":"brise du lac archibald 473ml 4c",
+           "name":"brise du lac archibald 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -354,8 +354,8 @@
            "taxe":true
         },
         {
-           "id":"4c désirée archibald 473ml",
-           "name":"4c désirée archibald 473ml",
+           "id":"désirée archibald 473ml 4c",
+           "name":"désirée archibald 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -363,8 +363,8 @@
            "taxe":true
         },
         {
-           "id":"4c joufflue archibald 473ml",
-           "name":"4c joufflue archibald 473ml",
+           "id":"joufflue archibald 473ml 4c",
+           "name":"joufflue archibald 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -372,8 +372,8 @@
            "taxe":true
         },
         {
-           "id":"4c labatt 50 473ml",
-           "name":"4c labatt 50 473ml",
+           "id":"labatt 50 473ml 4c",
+           "name":"labatt 50 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -381,8 +381,8 @@
            "taxe":true
         },
         {
-           "id":"4c lacroix 355ml",
-           "name":"4c lacroix 355ml",
+           "id":"lacroix 355ml 4c",
+           "name":"lacroix 355ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -390,8 +390,8 @@
            "taxe":true
         },
         {
-           "id":"4c lacroix chai",
-           "name":"4c lacroix chai",
+           "id":"lacroix chai 4c",
+           "name":"lacroix chai 4c",
            "num":4,
            "category":"4 canette 16",
            "product":"beer",
@@ -399,8 +399,8 @@
            "taxe":true
         },
         {
-           "id":"4c original organic lager 473ml",
-           "name":"4c original organic lager 473ml",
+           "id":"original organic lager 473ml 4c",
+           "name":"original organic lager 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -408,8 +408,8 @@
            "taxe":true
         },
         {
-           "id":"4c kirin ichiban 473ml",
-           "name":"4c kirin ichiban 473ml",
+           "id":"kirin ichiban 473ml 4c",
+           "name":"kirin ichiban 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -417,8 +417,8 @@
            "taxe":true
         },
         {
-           "id":"4c blanche de chambly unibroue 473ml",
-           "name":"4c blanche de chambly unibroue 473ml",
+           "id":"blanche de chambly unibroue 473ml 4c",
+           "name":"blanche de chambly unibroue 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -426,8 +426,8 @@
            "taxe":true
         },
         {
-           "id":"4c hipl de rivière trouble unibroue 473ml",
-           "name":"4c hipl de rivière trouble unibroue 473ml",
+           "id":"hipl de rivière trouble unibroue 473ml 4c",
+           "name":"hipl de rivière trouble unibroue 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -435,8 +435,8 @@
            "taxe":true
         },
         {
-           "id":"4c maudite unibroue 473ml",
-           "name":"4c maudite unibroue 473ml",
+           "id":"maudite unibroue 473ml 4c",
+           "name":"maudite unibroue 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -444,8 +444,8 @@
            "taxe":true
         },
         {
-           "id":"4c la fin du monde unibroue 473ml",
-           "name":"4c la fin du monde unibroue 473ml",
+           "id":"la fin du monde unibroue 473ml 4c",
+           "name":"la fin du monde unibroue 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -453,8 +453,8 @@
            "taxe":true
         },
         {
-           "id":"4c goose island ipa 473ml",
-           "name":"4c goose island ipa 473ml",
+           "id":"goose island ipa 473ml 4c",
+           "name":"goose island ipa 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -462,8 +462,8 @@
            "taxe":true
         },
         {
-           "id":"4c guinness 473ml",
-           "name":"4c guinness 473ml",
+           "id":"guinness 473ml 4c",
+           "name":"guinness 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -471,8 +471,8 @@
            "taxe":true
         },
         {
-           "id":"4c organic stout cobblestone 473ml",
-           "name":"4c organic stout cobblestone 473ml",
+           "id":"organic stout cobblestone 473ml 4c",
+           "name":"organic stout cobblestone 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -480,8 +480,8 @@
            "taxe":true
         },
         {
-           "id":"4c teasy 473ml",
-           "name":"4c teasy 473ml",
+           "id":"teasy 473ml 4c",
+           "name":"teasy 473ml 4c",
            "num":4,
            "category":"4 canette 18",
            "product":"beer",
@@ -491,8 +491,8 @@
         
         
         {
-           "id":"12c blue ribbon 355ml",
-           "name":"12c blue ribbon 355ml",
+           "id":"blue ribbon 355ml 12c",
+           "name":"blue ribbon 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -500,8 +500,8 @@
            "taxe":true
         },
         {
-           "id":"12c busch 355ml",
-           "name":"12c busch 355ml",
+           "id":"busch 355ml 12c",
+           "name":"busch 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -509,8 +509,8 @@
            "taxe":true
         },
         {
-           "id":"12c bleue dry 355ml",
-           "name":"12c bleue dry 355ml",
+           "id":"bleue dry 355ml 12c",
+           "name":"bleue dry 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -518,8 +518,8 @@
            "taxe":true
         },
         {
-           "id":"12c bleue 355ml",
-           "name":"12c bleue 355ml",
+           "id":"bleue 355ml 12c",
+           "name":"bleue 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -527,8 +527,8 @@
            "taxe":true
         },
         {
-           "id":"12c budlight 355ml",
-           "name":"12c budlight 355ml",
+           "id":"budlight 355ml 12c",
+           "name":"budlight 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -536,8 +536,8 @@
            "taxe":true
         },
         {
-           "id":"12c budlight seltzer 355ml",
-           "name":"12c budlight seltzer 355ml",
+           "id":"budlight seltzer 355ml 12c",
+           "name":"budlight seltzer 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -545,8 +545,8 @@
            "taxe":true
         },
         {
-           "id":"12c budlight lime 355ml",
-           "name":"12c budlight lime 355ml",
+           "id":"budlight lime 355ml 12c",
+           "name":"budlight lime 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -554,8 +554,8 @@
            "taxe":true
         },
         {
-           "id":"12c ultra michelob 355ml",
-           "name":"12c ultra michelob 355ml",
+           "id":"ultra michelob 355ml 12c",
+           "name":"ultra michelob 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -563,8 +563,8 @@
            "taxe":true
         },
         {
-           "id":"12c stella artois 355ml",
-           "name":"12c stella artois 355ml",
+           "id":"stella artois 355ml 12c",
+           "name":"stella artois 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -572,8 +572,8 @@
            "taxe":true
         },
         {
-           "id":"12c corona 355ml",
-           "name":"12c corona 355ml",
+           "id":"corona 355ml 12c",
+           "name":"corona 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -581,8 +581,8 @@
            "taxe":true
         },
         {
-           "id":"12c black label 355ml",
-           "name":"12c black label 355ml",
+           "id":"black label 355ml 12c",
+           "name":"black label 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -590,8 +590,8 @@
            "taxe":true
         },
         {
-           "id":"12c budweiser 355ml",
-           "name":"12c budweiser 355ml",
+           "id":"budweiser 355ml 12c",
+           "name":"budweiser 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -599,8 +599,8 @@
            "taxe":true
         },
         {
-           "id":"12c budweiser zero 355ml",
-           "name":"12c budweiser zero 355ml",
+           "id":"budweiser zero 355ml 12c",
+           "name":"budweiser zero 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -608,8 +608,8 @@
            "taxe":true
         },
         {
-           "id":"12c labatt 50 355ml",
-           "name":"12c labatt 50 355ml",
+           "id":"labatt 50 355ml 12c",
+           "name":"labatt 50 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -617,8 +617,8 @@
            "taxe":true
         },
         {
-           "id":"12c alexander keith 355ml",
-           "name":"12c alexander keith 355ml",
+           "id":"alexander keith 355ml 12c",
+           "name":"alexander keith 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -626,8 +626,8 @@
            "taxe":true
         },
         {
-           "id":"12c rolling rock 355ml",
-           "name":"12c rolling rock 355ml",
+           "id":"rolling rock 355ml 12c",
+           "name":"rolling rock 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -635,8 +635,8 @@
            "taxe":true
         },
         {
-           "id":"12c molson dry 355ml",
-           "name":"12c molson dry 355ml",
+           "id":"molson dry 355ml 12c",
+           "name":"molson dry 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -644,8 +644,8 @@
            "taxe":true
         },
         {
-           "id":"12c molson common bond 355ml",
-           "name":"12c molson common bond 355ml",
+           "id":"molson common bond 355ml 12c",
+           "name":"molson common bond 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -653,8 +653,8 @@
            "taxe":true
         },
         {
-           "id":"12c molson canadian 355ml",
-           "name":"12c molson canadian 355ml",
+           "id":"molson canadian 355ml 12c",
+           "name":"molson canadian 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -662,8 +662,8 @@
            "taxe":true
         },
         {
-           "id":"12c cors light 355ml",
-           "name":"12c cors light 355m",
+           "id":"cors light 355ml 12c",
+           "name":"cors light 355m 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -671,8 +671,8 @@
            "taxe":true
         },
         {
-           "id":"12c cors original 355ml",
-           "name":"12c cors original 355ml",
+           "id":"cors original 355ml 12c",
+           "name":"cors original 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -680,8 +680,8 @@
            "taxe":true
         },
         {
-           "id":"12c beach day every day 355ml",
-           "name":"12c beach day every day 355ml",
+           "id":"beach day every day 355ml 12c",
+           "name":"beach day every day 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -689,8 +689,8 @@
            "taxe":true
         },
         {
-           "id":"12c nutrl 355ml",
-           "name":"12c nutrl 355ml",
+           "id":"nutrl 355ml 12c",
+           "name":"nutrl 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -698,8 +698,8 @@
            "taxe":true
         },
         {
-           "id":"12c pilsner 355ml",
-           "name":"12c pilsner 355ml",
+           "id":"pilsner 355ml 12c",
+           "name":"pilsner 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -707,8 +707,8 @@
            "taxe":true
         },
         {
-           "id":"12c ipa goose island 355ml",
-           "name":"12c ipa goose island 355ml",
+           "id":"ipa goose island 355ml 12c",
+           "name":"ipa goose island 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -716,8 +716,8 @@
            "taxe":true
         },
         {
-           "id":"12c white claw 355ml",
-           "name":"12c white claw 355ml",
+           "id":"white claw 355ml 12c",
+           "name":"white claw 355ml 12c",
            "num":12,
            "category":"12 canette 16",
            "product":"beer",
@@ -727,8 +727,8 @@
         
         
         {
-           "id":"6c busch 355ml",
-           "name":"6c busch 355ml",
+           "id":"busch 355ml 6c",
+           "name":"busch 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -736,8 +736,8 @@
            "taxe":true
         },
         {
-           "id":"6c blue ribbon 355ml",
-           "name":"6c blue ribbon 355ml",
+           "id":"blue ribbon 355ml 6c",
+           "name":"blue ribbon 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -745,8 +745,8 @@
            "taxe":true
         },
         {
-           "id":"6c rolling rock 355ml",
-           "name":"6c rolling rock 355ml",
+           "id":"rolling rock 355ml 6c",
+           "name":"rolling rock 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -754,8 +754,8 @@
            "taxe":true
         },
         {
-           "id":"6c bleue dry 355ml",
-           "name":"6c bleue dry 355ml",
+           "id":"bleue dry 355ml 6c",
+           "name":"bleue dry 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -763,8 +763,8 @@
            "taxe":true
         },
         {
-           "id":"6c budweiser 355ml",
-           "name":"6c budweiser 355ml",
+           "id":"budweiser 355ml 6c",
+           "name":"budweiser 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -772,8 +772,8 @@
            "taxe":true
         },
         {
-           "id":"6c budlight 355ml",
-           "name":"6c budlight 355ml",
+           "id":"budlight 355ml 6c",
+           "name":"budlight 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -781,8 +781,8 @@
            "taxe":true
         },
         {
-           "id":"6c budlight 473ml",
-           "name":"6c budlight 473ml",
+           "id":"budlight 473ml 6c",
+           "name":"budlight 473ml 6c",
            "num":6,
            "category":"6 canette 18",
            "product":"beer",
@@ -790,8 +790,8 @@
            "taxe":true
         },
         {
-           "id":"6c budweiser 473ml",
-           "name":"6c budweiser 473ml",
+           "id":"budweiser 473ml 6c",
+           "name":"budweiser 473ml 6c",
            "num":6,
            "category":"6 canette 18",
            "product":"beer",
@@ -799,8 +799,8 @@
            "taxe":true
         },
         {
-           "id":"6c budweiser zéro 355ml",
-           "name":"6c budweiser zéro 355ml",
+           "id":"budweiser zéro 355ml 6c",
+           "name":"budweiser zéro 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -808,8 +808,8 @@
            "taxe":true
         },
         {
-           "id":"6c budlight chelada 473ml",
-           "name":"6c budlight chelada 473ml",
+           "id":"budlight chelada 473ml 6c",
+           "name":"budlight chelada 473ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -817,8 +817,8 @@
            "taxe":true
         },
         {
-           "id":"6c budlight seltzer 355ml",
-           "name":"6c budlight seltzer 355ml",
+           "id":"budlight seltzer 355ml 6c",
+           "name":"budlight seltzer 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -826,8 +826,8 @@
            "taxe":true
         },
         {
-           "id":"6c bleue 355ml",
-           "name":"6c bleue 355ml",
+           "id":"bleue 355ml 6c",
+           "name":"bleue 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -835,8 +835,8 @@
            "taxe":true
         },
         {
-           "id":"6c heneiken 355ml",
-           "name":"6c heneiken 355ml",
+           "id":"heneiken 355ml 6c",
+           "name":"heneiken 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -844,8 +844,8 @@
            "taxe":true
         },
         {
-           "id":"6c corona 355ml",
-           "name":"6c corona 355ml",
+           "id":"corona 355ml 6c",
+           "name":"corona 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -853,8 +853,8 @@
            "taxe":true
         },
         {
-           "id":"6c beck's 355ml",
-           "name":"6c beck's 355ml",
+           "id":"beck's 355ml 6c",
+           "name":"beck's 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -862,8 +862,8 @@
            "taxe":true
         },
         {
-           "id":"6c modelo 355ml",
-           "name":"6c modelo 355ml",
+           "id":"modelo 355ml 6c",
+           "name":"modelo 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -871,8 +871,8 @@
            "taxe":true
         },
         {
-           "id":"6c stella artois 355ml",
-           "name":"6c stella artois 355ml",
+           "id":"stella artois 355ml 6c",
+           "name":"stella artois 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -880,8 +880,8 @@
            "taxe":true
         },
         {
-           "id":"6c ultra michelob 355ml",
-           "name":"6c ultra michelob 355ml",
+           "id":"ultra michelob 355ml 6c",
+           "name":"ultra michelob 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -889,8 +889,8 @@
            "taxe":true
         },
         {
-           "id":"6c cors light 355ml",
-           "name":"6c cors light 355ml",
+           "id":"cors light 355ml 6c",
+           "name":"cors light 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -898,8 +898,8 @@
            "taxe":true
         },
         {
-           "id":"6c smirnoff 355ml",
-           "name":"6c smirnoff 355ml",
+           "id":"smirnoff 355ml 6c",
+           "name":"smirnoff 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -907,8 +907,8 @@
            "taxe":true
         },
         {
-           "id":"6c white claw 355ml",
-           "name":"6c white claw 355ml",
+           "id":"white claw 355ml 6c",
+           "name":"white claw 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -916,8 +916,8 @@
            "taxe":true
         },
         {
-           "id":"6c beach day every day 355ml",
-           "name":"6c beach day every day 355ml",
+           "id":"beach day every day 355ml 6c",
+           "name":"beach day every day 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -925,8 +925,8 @@
            "taxe":true
         },
         {
-           "id":"6c nutrl 355ml",
-           "name":"6c nutrl 355ml",
+           "id":"nutrl 355ml 6c",
+           "name":"nutrl 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -934,8 +934,8 @@
            "taxe":true
         },
         {
-           "id":"6c black label 355ml",
-           "name":"6c black label 355ml",
+           "id":"black label 355ml 6c",
+           "name":"black label 355ml 6c",
            "num":6,
            "category":"6 canette 16",
            "product":"beer",
@@ -1139,8 +1139,8 @@
         
         
         {
-           "id":"1c NO2 473ml",
-           "name":"1c NO2 473ml",
+           "id":"NO2 473ml 1c",
+           "name":"NO2 473ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1148,8 +1148,8 @@
            "taxe":true
         },
         {
-           "id":"1c redrain 473ml",
-           "name":"1c redrain 473ml",
+           "id":"redrain 473ml 1c",
+           "name":"redrain 473ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1157,8 +1157,8 @@
            "taxe":true
         },
         {
-           "id":"1c rockstar 473ml",
-           "name":"1c rockstar 473ml",
+           "id":"rockstar 473ml 1c",
+           "name":"rockstar 473ml 1c",
            "num":1,
            "category":"1 canette 18",
            "product":"energy drink",
@@ -1166,8 +1166,8 @@
            "taxe":true
         },
         {
-           "id":"1c rockstar sans alcool 473ml",
-           "name":"1c rockstar sans alcool 473ml",
+           "id":"rockstar sans alcool 473ml 1c",
+           "name":"rockstar sans alcool 473ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1175,8 +1175,8 @@
            "taxe":true
         },
         {
-           "id":"2c rockstar sans alcool 473ml",
-           "name":"2c rockstar sans alcool 473ml",
+           "id":"rockstar sans alcool 473ml 2c",
+           "name":"rockstar sans alcool 473ml 2c",
            "num":2,
            "category":"2 canette 16",
            "product":"energy drink",
@@ -1184,8 +1184,8 @@
            "taxe":true
         },
         {
-           "id":"1c monster 473ml",
-           "name":"1c monster 473ml",
+           "id":"monster 473ml 1c",
+           "name":"monster 473ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1193,8 +1193,8 @@
            "taxe":true
         },
         {
-           "id":"2c monster 473ml",
-           "name":"2c monster 473ml",
+           "id":"monster 473ml 2c",
+           "name":"monster 473ml 2c",
            "num":2,
            "category":"2 canette 16",
            "product":"energy drink",
@@ -1202,8 +1202,8 @@
            "taxe":true
         },
         {
-           "id":"1c redbull 250ml",
-           "name":"1c redbull 250ml",
+           "id":"redbull 250ml 1c",
+           "name":"redbull 250ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1211,8 +1211,8 @@
            "taxe":true
         },
         {
-           "id":"1c redbull 355ml",
-           "name":"1c redbull 355ml",
+           "id":"redbull 355ml 1c",
+           "name":"redbull 355ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
@@ -1220,8 +1220,8 @@
            "taxe":true
         },
         {
-           "id":"1c redbull 473ml",
-           "name":"1c redbull 473ml",
+           "id":"redbull 473ml 1c",
+           "name":"redbull 473ml 1c",
            "num":1,
            "category":"1 canette 16",
            "product":"energy drink",
