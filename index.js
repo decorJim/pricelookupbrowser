@@ -32,7 +32,8 @@ function getItems() {
         for (let i = 0; i < array.length; i++) {
             const button = document.createElement("button");
             const label = array[i].name?.trim() || array[i].id;
-            button.textContent = label.replace(/\s+(1c|2c|4c|6c|12c)\s+(\d+(?:[.,]\d+)?\s*ml)$/i, " | $1 | $2");
+            button.textContent = label.replace(/\s+(1c|2c|4c|6c|12c)\s+(\d+(?:[.,]\d+)?\s*ml)$/i, " | $1 | $2")
+                .replace(/\s+(1b)\s+(\d+(?:[.,]\d+)?\s*(?:ml|l))$/i, " | $1 | $2");
             button.classList.add("suggestion-button");
             button.addEventListener('click',()=>{
                 console.log(`${button.textContent} button clicked`)
