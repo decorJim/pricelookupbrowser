@@ -68,7 +68,8 @@ function showSuggestions() {
     for (let i = 0; i < buttons.length; i++) {
         const product = array[i];
         const nameMatches = (product.name ?? "").toLowerCase().includes(query);
-        const packageMatches = !prefix || product.id.toLowerCase().split(/\s+/, 1)[0] === prefix;
+        const idWords = product.id.trim().toLowerCase().split(/\s+/);
+        const packageMatches = !prefix || idWords[idWords.length - 1] === prefix || idWords[0] === prefix;
         buttons[i].style.display = nameMatches && packageMatches ? "" : "none";
     }
 }
