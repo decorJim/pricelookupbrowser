@@ -1230,8 +1230,8 @@
         },
         
         {
-           "id":"1b boisson gaz 2L",
-           "name":"1b boisson gaz 2L",
+           "id":"boisson gaz 1b 2L",
+           "name":"boisson gaz 1b 2L",
            "num":1,
            "category":"1 canette 16",
            "product":"boisson gaz",
@@ -1239,8 +1239,8 @@
            "taxe":false
         },
         {
-           "id":"1b boisson gaz 710ml",
-           "name":"1b boisson gaz 710ml",
+           "id":"boisson gaz 1b 710ml",
+           "name":"boisson gaz 1b 710ml",
            "num":1,
            "category":"1 canette 16",
            "product":"boisson gaz",
@@ -1276,8 +1276,8 @@
            "taxe":false
         },
         {
-           "id":"1b starbuck 405ml",
-           "name":"1b starbuck 405ml",
+           "id":"starbuck 1b 405ml",
+           "name":"starbuck 1b 405ml",
            "num":1,
            "category":"caffé",
            "product":"caffé",
@@ -1285,8 +1285,8 @@
            "taxe":true
         },
         {
-           "id":"1b starbuck 281ml",
-           "name":"1b starbuck 281ml",
+           "id":"starbuck 1b 281ml",
+           "name":"starbuck 1b 281ml",
            "num":1,
            "category":"caffé",
            "product":"caffé",
