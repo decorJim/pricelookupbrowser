@@ -67,9 +67,14 @@ function showSuggestions() {
 
     for (let i = 0; i < buttons.length; i++) {
         const product = array[i];
-        const nameMatches = (product.name ?? "").toLowerCase().includes(query);
-        const idWords = product.id.trim().toLowerCase().split(/\s+/);
-        const packageMatches = !prefix || idWords[idWords.length - 1] === prefix || idWords[0] === prefix;
+        const productName = (product.name ?? "").trim().toLowerCase();
+        const nameWithoutPack = productName.replace(/\s+(?:1|2|4|6|12)c(?=\s+\d+(?:[.,]\d+)?\s*ml$)/, "");
+        const nameMatches = productName.includes(query) || nameWithoutPack.includes(query);
+        const id = product.id.trim().toLowerCase();
+        const idWords = id.split(/\s+/);
+        const packBeforeSize = id.match(/\s+(1c|2c|4c|6c|12c)\s+\d+(?:[.,]\d+)?\s*ml$/)?.[1];
+        const packageMatches = !prefix || packBeforeSize === prefix ||
+            idWords[idWords.length - 1] === prefix || idWords[0] === prefix;
         buttons[i].style.display = nameMatches && packageMatches ? "" : "none";
     }
 }
