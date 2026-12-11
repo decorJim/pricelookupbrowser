@@ -139,10 +139,12 @@ body {
 }
 
 .volume-shortcut-container .number-shortcut-box {
-    min-height: 62px;
-    padding: 8px;
+    box-sizing: border-box;
+    min-width: 135px;
+    min-height: 90px;
+    padding: 10px 12px;
     justify-content: center;
     align-items: center;
-    font-size: 26px;
+    font-size: 36px;
     font-weight: 700;
 }
