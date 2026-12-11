@@ -105,11 +105,10 @@ function showSuggestions() {
         const productName = (product.name ?? "").trim().toLowerCase();
         const nameWithoutPack = productName.replace(/\s+(?:1|2|4|6|12)c(?=\s+\d+(?:[.,]\d+)?\s*ml$)/, "");
         const nameMatches = productName.includes(query) || nameWithoutPack.includes(query);
-        const id = product.id.trim().toLowerCase();
-        const idWords = id.split(/\s+/);
-        const packBeforeSize = id.match(/\s+(1c|2c|4c|6c|12c)\s+\d+(?:[.,]\d+)?\s*ml$/)?.[1];
+        const nameWords = productName.split(/\s+/);
+        const packBeforeSize = productName.match(/\s+(1c|2c|4c|6c|12c)\s+\d+(?:[.,]\d+)?\s*ml$/)?.[1];
         const packageMatches = !prefix || packBeforeSize === prefix ||
-            idWords[idWords.length - 1] === prefix || idWords[0] === prefix;
+            nameWords[nameWords.length - 1] === prefix || nameWords[0] === prefix;
         const volumeMatches = !selectedVolume || getProductVolumes(product).includes(selectedVolume);
         buttons[i].style.display = nameMatches && packageMatches && volumeMatches ? "" : "none";
     }
