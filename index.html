@@ -3,16 +3,19 @@
   <head>
     <script src="./index.js?v=11" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=22">
+    <link rel="stylesheet" type="text/css" href="index.css?v=23">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
 
   <body onload="getItems()" class="container">
     <h1 id="title" class="title" onclick="secretPage()">depanneur 16ieme</h1>
-    <div class="catalog-actions">
-      <button id="add-product" type="button" class="editor-button" disabled>Add product</button>
-      <button id="save-json" type="button" class="editor-button" hidden>Save JSON</button>
+    <div class="number-shortcut-container">
+      <button type="button" class="number-shortcut-box" data-package-prefix="1c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">1c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="2c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">2c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="4c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">4c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="6c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">6c</button>
+      <button type="button" class="number-shortcut-box" data-package-prefix="12c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">12c</button>
     </div>
     <div class="search-bar-container">
        <input type="text" id="search-bar" aria-label="Search by product name" placeholder="Search by product name" oninput="showSuggestions()" class="search-bar">
@@ -21,12 +24,9 @@
     <div id="suggestions-container">
       <div id="suggestions"></div>
     </div>
-    <div class="number-shortcut-container">
-      <button type="button" class="number-shortcut-box" data-package-prefix="1c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">1c</button>
-      <button type="button" class="number-shortcut-box" data-package-prefix="2c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">2c</button>
-      <button type="button" class="number-shortcut-box" data-package-prefix="4c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">4c</button>
-      <button type="button" class="number-shortcut-box" data-package-prefix="6c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">6c</button>
-      <button type="button" class="number-shortcut-box" data-package-prefix="12c" aria-pressed="false" onclick="addNumber(this.dataset.packagePrefix)">12c</button>
+    <div class="catalog-actions">
+      <button id="add-product" type="button" class="editor-button" disabled>Add product</button>
+      <button id="save-json" type="button" class="editor-button" hidden>Save JSON</button>
     </div>
     
   </body>
