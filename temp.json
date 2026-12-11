@@ -901,7 +901,7 @@
   },
   {
     "id": "4L quebon homo 59",
-    "name": "4L quebon homo 59",
+    "name": "4L quebon lait homo 59",
     "num": 1,
     "category": "lait 4L",
     "product": "lait",
@@ -910,7 +910,7 @@
   },
   {
     "id": "4L quebon 2% 58",
-    "name": "4L quebon 2% 58",
+    "name": "4L quebon lait 2% 58",
     "num": 1,
     "category": "lait 4L",
     "product": "lait",
@@ -919,7 +919,7 @@
   },
   {
     "id": "2L quebon homo 43",
-    "name": "2L quebon homo 43",
+    "name": "2L quebon lait homo 43",
     "num": 1,
     "category": "lait 2L",
     "product": "lait",
@@ -928,7 +928,7 @@
   },
   {
     "id": "2L quebon 2% 46",
-    "name": "2L quebon 2% 46",
+    "name": "2L quebon lait 2% 46",
     "num": 1,
     "category": "lait 2L",
     "product": "lait 2L",
@@ -937,7 +937,7 @@
   },
   {
     "id": "1L quebon homo",
-    "name": "1L quebon homo",
+    "name": "1L quebon lait homo",
     "num": 1,
     "category": "lait 1L",
     "product": "lait",
@@ -946,7 +946,7 @@
   },
   {
     "id": "1L quebon 2%",
-    "name": "1L quebon 2%",
+    "name": "1L quebon lait 2%",
     "num": 1,
     "category": "lait 1L",
     "product": "lait",
