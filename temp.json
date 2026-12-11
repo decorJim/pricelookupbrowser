@@ -955,7 +955,7 @@
   },
   {
     "id": "1L lactantia 56",
-    "name": "1L lactantia 56",
+    "name": "1L lactantia lait 56",
     "num": 1,
     "category": "lait 1L",
     "product": "lait",
@@ -964,7 +964,7 @@
   },
   {
     "id": "2L lactantia 57",
-    "name": "2L lactantia 57",
+    "name": "2L lactantia lait 57",
     "num": 1,
     "category": "lait 2L",
     "product": "lait",
@@ -973,7 +973,7 @@
   },
   {
     "id": "1L lactantia lactose free",
-    "name": "1L lactantia lactose free",
+    "name": "1L lactantia lait lactose free",
     "num": 1,
     "category": "lait 1L",
     "product": "lait",
@@ -982,7 +982,7 @@
   },
   {
     "id": "2L lactantia lactose free",
-    "name": "2L lactantia lactose free",
+    "name": "2L lactantia lait lactose free",
     "num": 1,
     "category": "lait 2L",
     "product": "lait",
