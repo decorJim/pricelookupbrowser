@@ -900,7 +900,7 @@
     "taxe": true
   },
   {
-    "id": "4L quebon homo",
+    "id": "4L quebon homo 59",
     "name": "4L quebon homo 59",
     "num": 1,
     "category": "lait 4L",
@@ -909,7 +909,7 @@
     "taxe": false
   },
   {
-    "id": "4L quebon 2%",
+    "id": "4L quebon 2% 58",
     "name": "4L quebon 2% 58",
     "num": 1,
     "category": "lait 4L",
@@ -918,7 +918,7 @@
     "taxe": false
   },
   {
-    "id": "2L quebon homo",
+    "id": "2L quebon homo 43",
     "name": "2L quebon homo 43",
     "num": 1,
     "category": "lait 2L",
@@ -927,7 +927,7 @@
     "taxe": false
   },
   {
-    "id": "2L quebon 2%",
+    "id": "2L quebon 2% 46",
     "name": "2L quebon 2% 46",
     "num": 1,
     "category": "lait 2L",
@@ -954,7 +954,7 @@
     "taxe": false
   },
   {
-    "id": "1L lactantia",
+    "id": "1L lactantia 56",
     "name": "1L lactantia 56",
     "num": 1,
     "category": "lait 1L",
@@ -963,7 +963,7 @@
     "taxe": false
   },
   {
-    "id": "2L lactantia",
+    "id": "2L lactantia 57",
     "name": "2L lactantia 57",
     "num": 1,
     "category": "lait 2L",
@@ -999,7 +999,7 @@
     "taxe": false
   },
   {
-    "id": "473ml chocolate",
+    "id": "473ml chocolate 37",
     "name": "473ml chocolate 37",
     "num": 1,
     "category": "lait chocolat 473ml",
