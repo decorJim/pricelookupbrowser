@@ -1,6 +1,7 @@
 var array=[];
 
 var catalogBase;
+let selectedVolume = "";
 
 async function getArray() {
     const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
@@ -22,6 +23,7 @@ async function getArray() {
 function getItems() {
     this.getArray().then(()=>{
         setupCatalogDownload();
+        setupVolumeShortcuts();
         const addButton = document.getElementById("add-product");
         addButton.addEventListener("click", () => {
             sessionStorage.setItem("catalogDraft", JSON.stringify({ base: catalogBase, products: array }));
@@ -47,6 +49,33 @@ function getItems() {
     })
 }
 
+function getProductVolumes(product) {
+    const label = product.name?.trim() || product.id;
+    return Array.from(label.matchAll(/\b(\d+(?:[.,]\d+)?)\s*ml\b/gi),
+        match => Number(match[1].replace(",", ".")) + "ml");
+}
+
+function setupVolumeShortcuts() {
+    const container = document.getElementById("volume-shortcuts");
+    const volumes = [...new Set(array.flatMap(getProductVolumes))];
+    volumes.sort((a, b) => parseFloat(a) - parseFloat(b));
+
+    for (const volume of volumes) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "number-shortcut-box";
+        button.dataset.volume = volume;
+        button.textContent = volume;
+        button.setAttribute("aria-pressed", "false");
+        button.addEventListener("click", () => {
+            selectedVolume = selectedVolume === volume ? "" : volume;
+            showSuggestions();
+        });
+        container.appendChild(button);
+    }
+    container.hidden = volumes.length === 0;
+}
+
 function getSearchTerms() {
     const query = document.getElementById("search-bar").value.trim();
     const firstWord = query.split(/\s+/, 1)[0].toLowerCase();
@@ -65,6 +94,10 @@ function showSuggestions() {
         button.setAttribute("aria-pressed", String(button.dataset.packagePrefix === prefix));
     }
 
+    for (const button of document.querySelectorAll("#volume-shortcuts button")) {
+        button.setAttribute("aria-pressed", String(button.dataset.volume === selectedVolume));
+    }
+
     const buttons = document.getElementById("suggestions").getElementsByTagName("button");
 
     for (let i = 0; i < buttons.length; i++) {
@@ -77,7 +110,8 @@ function showSuggestions() {
         const packBeforeSize = id.match(/\s+(1c|2c|4c|6c|12c)\s+\d+(?:[.,]\d+)?\s*ml$/)?.[1];
         const packageMatches = !prefix || packBeforeSize === prefix ||
             idWords[idWords.length - 1] === prefix || idWords[0] === prefix;
-        buttons[i].style.display = nameMatches && packageMatches ? "" : "none";
+        const volumeMatches = !selectedVolume || getProductVolumes(product).includes(selectedVolume);
+        buttons[i].style.display = nameMatches && packageMatches && volumeMatches ? "" : "none";
     }
 }
 
@@ -87,6 +121,7 @@ function secretPage() {
 }
 
 function resetContent() {
+    selectedVolume = "";
     document.getElementById("search-bar").value = "";
     showSuggestions();
 }
