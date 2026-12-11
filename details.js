@@ -4,8 +4,8 @@ const editActions = document.getElementById("edit-actions");
 const editStatus = document.getElementById("edit-status");
 const deleteButton = document.getElementById("delete-product");
 
-function normalizedId(id) {
-    return id.trim().toLowerCase();
+function normalizedName(name) {
+    return (name ?? "").trim().toLowerCase();
 }
 
 function getDetails() {
@@ -49,13 +49,13 @@ editor.addEventListener("submit", event => {
         } else if (input.type === "number") {
             product[input.name] = input.valueAsNumber;
         } else {
-            product[input.name] = input.name === "id" ? input.value.trim() : input.value;
+            product[input.name] = ["id", "name"].includes(input.name) ? input.value.trim() : input.value;
         }
     }
 
-    const id = normalizedId(product.id);
-    if (!id || draft.products.some((row, index) => index !== selected && normalizedId(row.id) === id)) {
-        editStatus.textContent = "Enter an ID that is unique in the catalog.";
+    const name = normalizedName(product.name);
+    if (!name || draft.products.some((row, index) => index !== selected && normalizedName(row.name) === name)) {
+        editStatus.textContent = "Enter a product name that is unique in the catalog.";
         return;
     }
 
@@ -77,7 +77,7 @@ deleteButton.addEventListener("click", () => {
         return;
     }
 
-    if (!window.confirm('Delete "' + product.id + '" from this catalog? The deletion will be included when you use Save JSON.')) {
+    if (!window.confirm('Delete "' + (product.name?.trim() || product.id) + '" from this catalog? The deletion will be included when you use Save JSON.')) {
         return;
     }
 
