@@ -21,6 +21,7 @@ async function getArray() {
 }
 
 function getItems() {
+    setupUnfocusedBarcodeSearch();
     this.getArray().then(()=>{
         setupCatalogDownload();
         setupVolumeShortcuts();
@@ -75,6 +76,41 @@ function setupVolumeShortcuts() {
         container.appendChild(button);
     }
     container.hidden = volumes.length === 0;
+}
+
+function setupUnfocusedBarcodeSearch() {
+    const searchBar = document.getElementById("search-bar");
+    let digits = "";
+    let scanTimer;
+
+    function submitScan() {
+        clearTimeout(scanTimer);
+        const { prefix } = getSearchTerms();
+        searchBar.value = prefix ? prefix + " " + digits : digits;
+        digits = "";
+        showSuggestions();
+    }
+
+    document.addEventListener("keydown", event => {
+        if (event.defaultPrevented || event.isComposing || event.repeat ||
+            event.ctrlKey || event.altKey || event.metaKey ||
+            event.target.isContentEditable || event.target.closest?.("input, textarea, select")) {
+            return;
+        }
+
+        if (/^\d$/.test(event.key)) {
+            event.preventDefault();
+            digits += event.key;
+            clearTimeout(scanTimer);
+            scanTimer = setTimeout(submitScan, 200);
+        } else if (event.key === "Enter" && digits) {
+            event.preventDefault();
+            submitScan();
+        } else if (event.key !== "Shift") {
+            clearTimeout(scanTimer);
+            digits = "";
+        }
+    });
 }
 
 function getSearchTerms() {
