@@ -91,6 +91,7 @@ function getSearchTerms() {
 function showSuggestions() {
     const { prefix, name } = getSearchTerms();
     const query = name.toLowerCase();
+    const isBarcode = /^\d+$/.test(query);
     for (const button of document.querySelectorAll("[data-package-prefix]")) {
         button.setAttribute("aria-pressed", String(button.dataset.packagePrefix === prefix));
     }
@@ -105,13 +106,15 @@ function showSuggestions() {
         const product = array[i];
         const productName = (product.name ?? "").trim().toLowerCase();
         const nameWithoutPack = productName.replace(/\s+(?:1|2|4|6|12)c(?=\s+\d+(?:[.,]\d+)?\s*ml$)/, "");
-        const nameMatches = productName.includes(query) || nameWithoutPack.includes(query);
+        const queryMatches = isBarcode
+            ? String(product.id ?? "").trim() === query
+            : productName.includes(query) || nameWithoutPack.includes(query);
         const nameWords = productName.split(/\s+/);
         const packBeforeSize = productName.match(/\s+(1c|2c|4c|6c|12c)\s+\d+(?:[.,]\d+)?\s*ml$/)?.[1];
         const packageMatches = !prefix || packBeforeSize === prefix ||
             nameWords[nameWords.length - 1] === prefix || nameWords[0] === prefix;
         const volumeMatches = !selectedVolume || getProductVolumes(product).includes(selectedVolume);
-        buttons[i].style.display = nameMatches && packageMatches && volumeMatches ? "" : "none";
+        buttons[i].style.display = queryMatches && packageMatches && volumeMatches ? "" : "none";
     }
 }
 
