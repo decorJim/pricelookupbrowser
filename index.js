@@ -86,7 +86,7 @@ function setupPriceHistory() {
     const clear = document.getElementById("price-history-clear");
     const empty = document.getElementById("price-history-empty");
     const list = document.getElementById("price-history-list");
-    const priceFormat = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
+    const priceFormat = new Intl.NumberFormat("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
     toggle.addEventListener("click", () => {
         if (panel.hidden) {
