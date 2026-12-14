@@ -39,7 +39,7 @@ body {
     box-sizing: border-box;
     width: 800px;
     min-height: 128px;
-    padding: 10px 76px 10px 22px;
+    padding: 10px 76px 10px 84px;
     border: 2px solid #bacce2;
     border-radius: 18px;
     background: #f7faff;
@@ -153,4 +153,39 @@ body {
 .volume-shortcut-container [data-volume="473ml"],
 .volume-shortcut-container [data-volume="740ml"] {
     border: 3px solid #17766d;
+}
+
+
+#price-history-toggle {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 56px;
+    height: 52px;
+    padding: 0;
+    font-size: 36px;
+    line-height: 1;
+}
+
+#price-history {
+    box-sizing: border-box;
+    width: 800px;
+    margin-top: 12px;
+    padding: 16px 22px;
+    border: 2px solid #bacce2;
+    border-radius: 18px;
+    background: #f7faff;
+    color: #17365d;
+    font: 32px system-ui, sans-serif;
+}
+
+#price-history h2 {
+    margin: 0;
+    font-size: 36px;
+}
+
+#price-history li {
+    padding: 6px 0;
+    overflow-wrap: anywhere;
 }

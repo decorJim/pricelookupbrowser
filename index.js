@@ -22,6 +22,7 @@ async function getArray() {
 
 function getItems() {
     setupUnfocusedBarcodeSearch();
+    setupPriceHistory();
     this.getArray().then(()=>{
         setupCatalogDownload();
         setupVolumeShortcuts();
@@ -43,6 +44,7 @@ function getItems() {
                 console.log(`${button.textContent} button clicked`)
                 sessionStorage.setItem("catalogDraft", JSON.stringify({ base: catalogBase, products: array }));
                 sessionStorage.setItem("selectedProductIndex", String(i));
+                sessionStorage.setItem("pendingPriceHistoryVisit", String(i));
                 window.location.href = 'details.html';
             })
             suggestionContainer.appendChild(button);
@@ -76,6 +78,29 @@ function setupVolumeShortcuts() {
         container.appendChild(button);
     }
     container.hidden = volumes.length === 0;
+}
+
+function setupPriceHistory() {
+    const toggle = document.getElementById("price-history-toggle");
+    const panel = document.getElementById("price-history");
+    const empty = document.getElementById("price-history-empty");
+    const list = document.getElementById("price-history-list");
+    const priceFormat = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
+
+    toggle.addEventListener("click", () => {
+        if (panel.hidden) {
+            const recent = JSON.parse(sessionStorage.getItem("recentProductPrices") || "[]");
+            const items = recent.map(({ name, price }) => {
+                const item = document.createElement("li");
+                item.textContent = name + " · " + (Number.isFinite(price) ? priceFormat.format(price) : "Price unavailable");
+                return item;
+            });
+            list.replaceChildren(...items);
+            empty.hidden = items.length > 0;
+        }
+        panel.hidden = !panel.hidden;
+        toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    });
 }
 
 function setupUnfocusedBarcodeSearch() {
