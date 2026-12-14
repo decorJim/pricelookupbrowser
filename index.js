@@ -83,6 +83,7 @@ function setupVolumeShortcuts() {
 function setupPriceHistory() {
     const toggle = document.getElementById("price-history-toggle");
     const panel = document.getElementById("price-history");
+    const clear = document.getElementById("price-history-clear");
     const empty = document.getElementById("price-history-empty");
     const list = document.getElementById("price-history-list");
     const priceFormat = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
@@ -97,9 +98,18 @@ function setupPriceHistory() {
             });
             list.replaceChildren(...items);
             empty.hidden = items.length > 0;
+            clear.disabled = items.length === 0;
         }
         panel.hidden = !panel.hidden;
         toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+
+    clear.addEventListener("click", () => {
+        sessionStorage.removeItem("recentProductPrices");
+        list.replaceChildren();
+        empty.hidden = false;
+        clear.disabled = true;
+        toggle.focus();
     });
 }
 
