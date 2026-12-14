@@ -11,12 +11,20 @@ function normalizedName(name) {
 function getDetails() {
     const draft = JSON.parse(sessionStorage.getItem("catalogDraft"));
     const selection = sessionStorage.getItem("selectedProductIndex");
+    const pendingVisit = sessionStorage.getItem("pendingPriceHistoryVisit");
+    sessionStorage.removeItem("pendingPriceHistoryVisit");
     const product = addingProduct
         ? draft && { id: "", name: "", num: "", category: "", product: "", price: "", taxe: false }
         : selection === null ? null : draft?.products[Number(selection)];
     if (!product) {
         editStatus.textContent = "Go back and select a product to edit.";
         return;
+    }
+
+    if (!addingProduct && pendingVisit !== null && pendingVisit === selection) {
+        const recent = JSON.parse(sessionStorage.getItem("recentProductPrices") || "[]");
+        recent.unshift({ name: product.name?.trim() || product.id, price: product.price });
+        sessionStorage.setItem("recentProductPrices", JSON.stringify(recent.slice(0, 10)));
     }
 
     editor.hidden = false;
