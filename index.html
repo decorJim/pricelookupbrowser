@@ -3,7 +3,7 @@
   <head>
     <script src="./index.js?v=17" type="application/javascript"></script>
     <title>Basic Front-End JavaScript Application</title>
-    <link rel="stylesheet" type="text/css" href="index.css?v=27">
+    <link rel="stylesheet" type="text/css" href="index.css?v=28">
     <link rel="stylesheet" href="buttons.css">
   
   </head>
@@ -19,8 +19,8 @@
     </div>
     <div id="volume-shortcuts" class="volume-shortcut-container" role="group" aria-label="Volume filters" hidden></div>
     <div class="search-bar-container">
-       <input type="text" id="search-bar" aria-label="Search by name or barcode" placeholder="Search by name or barcode" oninput="showSuggestions()" class="search-bar">
        <button id="search-keyboard-toggle" type="button" aria-label="On-screen search keyboard" aria-controls="search-keyboard" aria-expanded="false">⌨</button>
+       <input type="text" id="search-bar" aria-label="Search by name or barcode" placeholder="Search by name or barcode" oninput="showSuggestions()" class="search-bar">
        <button id="clear-button" type="button" aria-label="Clear search" class="clear-button" onclick="resetContent()">&#x2716;</button>
     </div>
     <div id="search-keyboard" role="group" aria-label="Search keyboard" hidden></div>
