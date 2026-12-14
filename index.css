@@ -39,7 +39,7 @@ body {
     box-sizing: border-box;
     width: 800px;
     min-height: 128px;
-    padding: 10px 140px 10px 22px;
+    padding: 10px 76px 10px 84px;
     border: 2px solid #bacce2;
     border-radius: 18px;
     background: #f7faff;
@@ -157,7 +157,7 @@ body {
 
 #search-keyboard-toggle {
     position: absolute;
-    right: 72px;
+    left: 12px;
     top: 50%;
     transform: translateY(-50%);
     width: 56px;
@@ -181,10 +181,11 @@ body {
 }
 
 .search-keyboard-row button {
-    min-width: 62px;
-    min-height: 68px;
+    box-sizing: border-box;
+    min-width: 70px;
+    min-height: 82px;
     padding: 4px 8px;
-    font-size: 32px;
+    font-size: 36px;
     touch-action: manipulation;
 }
 
