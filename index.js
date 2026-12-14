@@ -22,6 +22,7 @@ async function getArray() {
 
 function getItems() {
     setupUnfocusedBarcodeSearch();
+    setupSearchKeyboard();
     this.getArray().then(()=>{
         setupCatalogDownload();
         setupVolumeShortcuts();
@@ -76,6 +77,40 @@ function setupVolumeShortcuts() {
         container.appendChild(button);
     }
     container.hidden = volumes.length === 0;
+}
+
+function setupSearchKeyboard() {
+    const searchBar = document.getElementById("search-bar");
+    const toggle = document.getElementById("search-keyboard-toggle");
+    const keyboard = document.getElementById("search-keyboard");
+
+    toggle.addEventListener("click", () => {
+        keyboard.hidden = !keyboard.hidden;
+        toggle.setAttribute("aria-expanded", String(!keyboard.hidden));
+    });
+
+    for (const keys of ["1234567890", "qwertyuiop", "asdfghjkl", "zxcvbnm", ["é", "è", "à", "ç", "-", ".", "%", "Space", "⌫"]]) {
+        const row = document.createElement("div");
+        row.className = "search-keyboard-row";
+        for (const key of keys) {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = key;
+            if (key === "⌫") button.setAttribute("aria-label", "Backspace");
+            button.addEventListener("click", () => {
+                const start = searchBar.selectionStart;
+                const end = searchBar.selectionEnd;
+                if (key === "⌫") {
+                    searchBar.setRangeText("", start === end ? Math.max(0, start - 1) : start, end, "end");
+                } else {
+                    searchBar.setRangeText(key === "Space" ? " " : key, start, end, "end");
+                }
+                showSuggestions();
+            });
+            row.appendChild(button);
+        }
+        keyboard.appendChild(row);
+    }
 }
 
 function setupUnfocusedBarcodeSearch() {
