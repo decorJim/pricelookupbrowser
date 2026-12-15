@@ -1173,7 +1173,7 @@
     "id": "boisson gaz 1b 2L",
     "name": "boisson gaz 1b 2L",
     "num": 1,
-    "category": "1 canette 16",
+    "category": "1 bouteille 16",
     "product": "boisson gaz",
     "price": 39,
     "taxe": false
@@ -1182,7 +1182,7 @@
     "id": "boisson gaz 1b 710ml",
     "name": "boisson gaz 1b 710ml",
     "num": 1,
-    "category": "1 canette 16",
+    "category": "1 bouteille 16",
     "product": "boisson gaz",
     "price": 39,
     "taxe": false
@@ -1903,7 +1903,7 @@
     "price": 3.29,
     "taxe": true,
     "id": "062067382291",
-    "category": "1 cannette 17",
+    "category": "1 bouteille 17",
     "num": 1,
     "product": "Beer"
   },
@@ -1912,7 +1912,7 @@
     "price": 3.29,
     "taxe": true,
     "id": "072890000224",
-    "category": "1 cannette 17",
+    "category": "1 bouteille 17",
     "num": 1,
     "product": "Beer"
   },
