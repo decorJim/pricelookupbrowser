@@ -37,7 +37,7 @@
   },
   {
     "id": "cors light 1c 355ml",
-    "name": "cors light 1c 355ml",
+    "name": "coors light 1c 355ml",
     "num": 1,
     "category": "1 canette 17",
     "product": "beer",
@@ -108,12 +108,12 @@
     "taxe": true
   },
   {
-    "id": "heneiken 1c 355ml",
-    "name": "heneiken 1c 355ml",
+    "id": "072890000224",
+    "name": "heineken 1c 330ml",
     "num": 1,
     "category": "1 canette 16",
     "product": "beer",
-    "price": 2.79,
+    "price": 3.29,
     "taxe": true
   },
   {
@@ -190,7 +190,7 @@
   },
   {
     "id": "heneiken 1c 500ml",
-    "name": "heneiken 1c 500ml",
+    "name": "heineken 1c 500ml",
     "num": 1,
     "category": "1 canette 18",
     "product": "beer",
@@ -288,7 +288,7 @@
     "taxe": true
   },
   {
-    "id": "blue ribbon 4c 473ml",
+    "id": "056910403448",
     "name": "blue ribbon 4c 473ml",
     "num": 4,
     "category": "4 canette 17",
@@ -297,7 +297,7 @@
     "taxe": true
   },
   {
-    "id": "stella artois 4c 473ml",
+    "id": "062067382154",
     "name": "stella artois 4c 473ml",
     "num": 4,
     "category": "4 canette 17",
@@ -306,7 +306,7 @@
     "taxe": true
   },
   {
-    "id": "corona 4c 473ml",
+    "id": "062067388255",
     "name": "corona 4c 473ml",
     "num": 4,
     "category": "4 canette 17",
@@ -315,7 +315,7 @@
     "taxe": true
   },
   {
-    "id": "hoegaarden 4c 500ml",
+    "id": "062067377556",
     "name": "hoegaarden 4c 500ml",
     "num": 4,
     "category": "4 canette 17",
@@ -324,12 +324,12 @@
     "taxe": true
   },
   {
-    "id": "ipa 4c 473ml",
+    "id": "062067380556",
     "name": "ipa 4c 473ml",
     "num": 4,
-    "category": "4 canette 18",
+    "category": "4 canette 17",
     "product": "beer",
-    "price": 14.49,
+    "price": 13.99,
     "taxe": true
   },
   {
@@ -405,12 +405,12 @@
     "taxe": true
   },
   {
-    "id": "maudite unibroue 4c 473ml",
+    "id": "056910034734",
     "name": "maudite unibroue 4c 473ml",
     "num": 4,
-    "category": "4 canette 18",
+    "category": "4 canette 17",
     "product": "beer",
-    "price": 14.99,
+    "price": 15.99,
     "taxe": true
   },
   {
@@ -450,7 +450,7 @@
     "taxe": true
   },
   {
-    "id": "blue ribbon 12c 355ml",
+    "id": "056910403127",
     "name": "blue ribbon 12c 355ml",
     "num": 12,
     "category": "12 canette 17",
@@ -459,7 +459,7 @@
     "taxe": true
   },
   {
-    "id": "busch 12c 355ml",
+    "id": "062067318245",
     "name": "busch 12c 355ml",
     "num": 12,
     "category": "12 canette 17",
@@ -468,7 +468,7 @@
     "taxe": true
   },
   {
-    "id": "bleue dry 12c 355ml",
+    "id": "062067307249",
     "name": "bleue dry 12c 355ml",
     "num": 12,
     "category": "12 canette 17",
@@ -477,7 +477,7 @@
     "taxe": true
   },
   {
-    "id": "bleue 12c 355ml",
+    "id": "062067351242",
     "name": "bleue 12c 355ml",
     "num": 12,
     "category": "12 canette 17",
@@ -540,7 +540,7 @@
     "taxe": true
   },
   {
-    "id": "black label 12c 355ml",
+    "id": "056327113251",
     "name": "black label 12c 355ml",
     "num": 12,
     "category": "12 canette 17",
@@ -567,12 +567,12 @@
     "taxe": true
   },
   {
-    "id": "labatt 50 12c 355ml",
+    "id": "062067111242",
     "name": "labatt 50 12c 355ml",
     "num": 12,
     "category": "12 canette 16",
     "product": "beer",
-    "price": 17.99,
+    "price": 19.99,
     "taxe": true
   },
   {
@@ -622,7 +622,7 @@
   },
   {
     "id": "cors light 12c 355ml",
-    "name": "cors light 12c 355ml",
+    "name": "coors light 12c 355ml",
     "num": 12,
     "category": "12 canette 16",
     "product": "beer",
@@ -631,7 +631,7 @@
   },
   {
     "id": "cors original 12c 355ml",
-    "name": "cors original 12c 355ml",
+    "name": "coors original 12c 355ml",
     "num": 12,
     "category": "12 canette 16",
     "product": "beer",
@@ -684,7 +684,7 @@
     "taxe": true
   },
   {
-    "id": "busch 6c 355ml",
+    "id": "062067318344",
     "name": "busch 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -693,7 +693,7 @@
     "taxe": true
   },
   {
-    "id": "blue ribbon 6c 355ml",
+    "id": "056910406166",
     "name": "blue ribbon 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -711,7 +711,7 @@
     "taxe": true
   },
   {
-    "id": "bleue dry 6c 355ml",
+    "id": "062067307348",
     "name": "bleue dry 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -756,7 +756,7 @@
     "taxe": true
   },
   {
-    "id": "budweiser zero 6c 355ml",
+    "id": "062067381522",
     "name": "budweiser zero 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -792,16 +792,16 @@
     "taxe": true
   },
   {
-    "id": "heneiken 6c 355ml",
-    "name": "heneiken 6c 355ml",
+    "id": "072890006486",
+    "name": "heineken 6c 330ml",
     "num": 6,
-    "category": "6 canette 16",
+    "category": "6 canette 17",
     "product": "beer",
-    "price": 14.99,
+    "price": 17.99,
     "taxe": true
   },
   {
-    "id": "corona 6c 355ml",
+    "id": "062067382376",
     "name": "corona 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -828,7 +828,7 @@
     "taxe": true
   },
   {
-    "id": "stella artois 6c 355ml",
+    "id": "062067382192",
     "name": "stella artois 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -837,7 +837,7 @@
     "taxe": true
   },
   {
-    "id": "Michelob Ultra 6c 355ml",
+    "id": "062067377747",
     "name": "Michelob Ultra 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -846,12 +846,12 @@
     "taxe": true
   },
   {
-    "id": "cors light 6c 355ml",
-    "name": "cors light 6c 355ml",
+    "id": "056327183230",
+    "name": "coors light 6c 355ml",
     "num": 6,
-    "category": "6 canette 16",
+    "category": "6 canette 17",
     "product": "beer",
-    "price": 72,
+    "price": 14.99,
     "taxe": true
   },
   {
@@ -882,7 +882,7 @@
     "taxe": true
   },
   {
-    "id": "black label 6c 355ml",
+    "id": "056327113237",
     "name": "black label 6c 355ml",
     "num": 6,
     "category": "6 canette 17",
@@ -1218,8 +1218,8 @@
     "id": "starbuck 1b 405ml",
     "name": "starbuck 1b 405ml",
     "num": 1,
-    "category": "caffÃÂÃÂ©",
-    "product": "caffÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂ©",
     "price": 3.99,
     "taxe": true
   },
@@ -1227,8 +1227,8 @@
     "id": "starbuck 1b 281ml",
     "name": "starbuck 1b 281ml",
     "num": 1,
-    "category": "caffÃÂÃÂ©",
-    "product": "caffÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂ©",
     "price": 2.99,
     "taxe": true
   },
@@ -1389,7 +1389,7 @@
     "name": "busch ice 6c 355ml",
     "price": 10.99,
     "taxe": true,
-    "id": "busch ice 6c 355ml",
+    "id": "062067377679",
     "category": "6 canette 17",
     "num": 6,
     "product": "Beer"
@@ -1398,7 +1398,7 @@
     "name": "busch ice 12c 355ml",
     "price": 18.99,
     "taxe": true,
-    "id": "busch ice 12c 355ml",
+    "id": "062067377662",
     "category": "12 cannette 17",
     "num": 12,
     "product": "Beer"
@@ -1416,7 +1416,7 @@
     "name": "corona 1b 710ml",
     "price": 7.99,
     "taxe": true,
-    "id": "corona 1b 710ml",
+    "id": "062067383137",
     "category": "1 bouteille 18",
     "num": 1,
     "product": "Beer"
@@ -1425,7 +1425,7 @@
     "name": "busch max ice 6c 355ml",
     "price": 10.99,
     "taxe": true,
-    "id": "busch max ice 6c 355ml",
+    "id": "062067424748",
     "category": "1 cannette 17",
     "num": 6,
     "product": "Beer"
@@ -1479,16 +1479,16 @@
     "name": "beck's 4c 500ml",
     "price": 14.49,
     "taxe": true,
-    "id": "beck's 4c 500ml",
-    "category": "1 cannette 17",
+    "id": "062067376764",
+    "category": "4 cannette 17",
     "num": 1,
     "product": "Beer"
   },
   {
     "name": "corona 1b 330ml",
-    "price": 14.49,
+    "price": 3.29,
     "taxe": true,
-    "id": "corona 1b 330ml",
+    "id": "062067382406",
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Beer"
@@ -1497,7 +1497,7 @@
     "name": "stella artois 6b 330ml",
     "price": 14.49,
     "taxe": true,
-    "id": "stella artois 6b 330ml",
+    "id": "062067382222",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1506,7 +1506,7 @@
     "name": "hoegaarden 6b 330ml",
     "price": 14.49,
     "taxe": true,
-    "id": "hoegaarden 6b 330ml",
+    "id": "786150000205",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1515,7 +1515,7 @@
     "name": "Leffe blonde 6b 330ml",
     "price": 14.49,
     "taxe": true,
-    "id": "Leffe blonde 6b 330ml",
+    "id": "786150000243",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1524,7 +1524,7 @@
     "name": "Leffe brune 6b 330ml",
     "price": 14.49,
     "taxe": true,
-    "id": "Leffe brune 6b 330ml",
+    "id": "786150000281",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1533,7 +1533,7 @@
     "name": "Modelo Negra 6b 355ml",
     "price": 15.99,
     "taxe": true,
-    "id": "Modelo Negra 6b 355ml",
+    "id": "7501064192111",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1542,7 +1542,7 @@
     "name": "Modelo 6b 355ml",
     "price": 15.99,
     "taxe": true,
-    "id": "Modelo 6b 355ml",
+    "id": "7501064196379",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1569,16 +1569,16 @@
     "name": "archibald belle mer 4c 473ml",
     "price": 13.99,
     "taxe": true,
-    "id": "archibald belle mer 4c 473ml",
+    "id": "876976001446",
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
   },
   {
-    "name": "Archibald Panache double Limon IPA 4c 473ml",
+    "name": "Archibald Panache double Limonade IPA 4c 473ml",
     "price": 13.99,
     "taxe": true,
-    "id": "Archibald Panache double Limon IPA 4c 473ml",
+    "id": "876976008605",
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
@@ -1587,7 +1587,7 @@
     "name": "Archibald Panache Double Tropicale IPA 4c 473ml",
     "price": 13.99,
     "taxe": true,
-    "id": "Archibald Panache Double Tropicale IPA 4c 473ml",
+    "id": "876976008551",
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
@@ -1596,7 +1596,7 @@
     "name": "Archibald Panache Double IPA 4c 473ml",
     "price": 13.99,
     "taxe": true,
-    "id": "Archibald Panache Double IPA 4c 473ml",
+    "id": "876976007929",
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
@@ -1614,7 +1614,7 @@
     "name": "Archibald Coloc 4c 473ml",
     "price": 13.99,
     "taxe": true,
-    "id": "Archibald Coloc 4c 473ml",
+    "id": "876976007967",
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
@@ -1623,7 +1623,7 @@
     "name": "Michelob Ultra Zero 6c 355ml",
     "price": 14.99,
     "taxe": true,
-    "id": "Michelob Ultra Zero 6c 355ml",
+    "id": "062067427152",
     "category": "6 cannette 17",
     "num": 6,
     "product": "Beer"
@@ -1650,7 +1650,7 @@
     "name": "corona 6b 330ml",
     "price": 14.49,
     "taxe": true,
-    "id": "corona 6b 330ml",
+    "id": "062067382413",
     "category": "6 bouteille 17",
     "num": 6,
     "product": "Beer"
@@ -1668,8 +1668,8 @@
     "name": "black label dry 6c 355ml",
     "price": 10.99,
     "taxe": true,
-    "id": "black label dry 6c 355ml",
-    "category": "6 cannette",
+    "id": "056327005488",
+    "category": "6 cannette 17",
     "num": 6,
     "product": "Beer"
   },
@@ -1677,7 +1677,7 @@
     "name": "black label dry 12c 355ml",
     "price": 20.69,
     "taxe": true,
-    "id": "black label dry 12c 355ml",
+    "id": "056327005471",
     "category": "12 cannette 17",
     "num": 12,
     "product": "Beer"
@@ -1713,7 +1713,7 @@
     "name": "black label 1c 710ml",
     "price": 4.39,
     "taxe": true,
-    "id": "black label 1c 710ml",
+    "id": "056327113411",
     "category": "1 cannette 17",
     "num": 1,
     "product": "Beer"
@@ -1722,7 +1722,7 @@
     "name": "black label 2c 710ml",
     "price": 6.99,
     "taxe": true,
-    "id": "black label 2c 710ml",
+    "id": "056327113411",
     "category": "2 cannette 17",
     "num": 2,
     "product": "Beer"
@@ -1731,7 +1731,7 @@
     "name": "black label dry 1c 710ml",
     "price": 4.39,
     "taxe": true,
-    "id": "black label dry 1c 710ml",
+    "id": "056327006850",
     "category": "1 cannette 17",
     "num": 1,
     "product": "Beer"
@@ -1740,9 +1740,297 @@
     "name": "black label dry 2c 710ml",
     "price": 6.99,
     "taxe": true,
-    "id": "black label dry 2c 710ml",
+    "id": "056327006850",
     "category": "2 cannette 17",
     "num": 2,
+    "product": "Beer"
+  },
+  {
+    "name": "coors light 1c 710ml",
+    "price": 5.11,
+    "taxe": true,
+    "id": "056327183414",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "molson canadian 1c 710ml",
+    "price": 5.11,
+    "taxe": true,
+    "id": "056327006010",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Miller High Life 1c 355ml",
+    "price": 4.25,
+    "taxe": true,
+    "id": "056327025288",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson dry 5.5% 1c 710ml",
+    "price": 5.11,
+    "taxe": true,
+    "id": "056327703414",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson Export 1c 710ml",
+    "price": 5.11,
+    "taxe": true,
+    "id": "056327006652",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson Export 6c 355ml",
+    "price": 14.99,
+    "taxe": true,
+    "id": "056327006621",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson dry 5.5% 6c 355ml",
+    "price": 14.99,
+    "taxe": true,
+    "id": "056327703230",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "pilsner 6c 355ml",
+    "price": 10.99,
+    "taxe": true,
+    "id": "056327593237",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson dry 5.5% 6c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056327016934",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Miller Life 6c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056327012219",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Molson Export 6c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056327016903",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken 4c 500ml",
+    "price": 17.99,
+    "taxe": true,
+    "id": "072890004956",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "coors light 6c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056327007956",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Sleeman ZERO 6c 355ml",
+    "price": 13.99,
+    "taxe": true,
+    "id": "056910073559",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "coors original 6c 473ml",
+    "price": 16.99,
+    "taxe": true,
+    "id": "056327014626",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "archibald Matante 4c 473ml",
+    "price": 13.99,
+    "taxe": true,
+    "id": "876976000067",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "archibald Chipie 4c 473ml",
+    "price": 13.99,
+    "taxe": true,
+    "id": "876976000081",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "stella artois 1b 330ml",
+    "price": 3.29,
+    "taxe": true,
+    "id": "062067382291",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken 1b 330ml",
+    "price": 3.29,
+    "taxe": true,
+    "id": "072890000224",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken sans alcool 6c 330ml",
+    "price": 17.99,
+    "taxe": true,
+    "id": "072890005885",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken sans alcool 6b 330ml",
+    "price": 17.99,
+    "taxe": true,
+    "id": "072890005861",
+    "category": "6 bouteille 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "corona cero 6b 330ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067424977",
+    "category": "6 bouteille 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "molson canadian 6c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056327007949",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Flying fish 6b 355ml",
+    "price": 14.99,
+    "taxe": true,
+    "id": "062067426100",
+    "category": "6 bouteille 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken 6b 330ml",
+    "price": 17.99,
+    "taxe": true,
+    "id": "072890000033",
+    "category": "6 bouteille 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Old milwaukee 6c 355ml",
+    "price": 10.99,
+    "taxe": true,
+    "id": "056910402151",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Pabst max 6c 355ml",
+    "price": 11.49,
+    "taxe": true,
+    "id": "056910440368",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Colt 45 6c 355ml",
+    "price": 11.49,
+    "taxe": true,
+    "id": "056910002207",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "busch LAGER desalcoolisee 12c 355ml",
+    "price": 19.99,
+    "taxe": true,
+    "id": "062067425677",
+    "category": "12 cannette 17",
+    "num": 12,
+    "product": "Beer"
+  },
+  {
+    "name": "busch light 12c 355ml",
+    "price": 19.99,
+    "taxe": true,
+    "id": "062067427848",
+    "category": "12 cannette 17",
+    "num": 12,
+    "product": "Beer"
+  },
+  {
+    "name": "Colt 45 12c 355ml",
+    "price": 20.69,
+    "taxe": true,
+    "id": "056910002221",
+    "category": "12 cannette 17",
+    "num": 12,
+    "product": "Beer"
+  },
+  {
+    "name": "Miller High Life 12c 355ml",
+    "price": 19.99,
+    "taxe": true,
+    "id": "056327012059",
+    "category": "12 cannette 17",
+    "num": 12,
     "product": "Beer"
   }
 ]
