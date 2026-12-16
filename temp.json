@@ -603,15 +603,6 @@
     "taxe": true
   },
   {
-    "id": "molson common bond 12c 355ml",
-    "name": "molson common bond 12c 355ml",
-    "num": 12,
-    "category": "12 canette 16",
-    "product": "beer",
-    "price": 21.99,
-    "taxe": true
-  },
-  {
     "id": "056327073258",
     "name": "molson canadian 12c 355ml",
     "num": 12,
@@ -1218,8 +1209,8 @@
     "id": "starbuck 1b 405ml",
     "name": "starbuck 1b 405ml",
     "num": 1,
-    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
     "price": 3.99,
     "taxe": true
   },
@@ -1227,8 +1218,8 @@
     "id": "starbuck 1b 281ml",
     "name": "starbuck 1b 281ml",
     "num": 1,
-    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
     "price": 2.99,
     "taxe": true
   },
