@@ -882,60 +882,6 @@
     "taxe": true
   },
   {
-    "id": "4L quebon homo 59",
-    "name": "4L quebon lait homo 59",
-    "num": 1,
-    "category": "lait 4L",
-    "product": "lait",
-    "price": 8.76,
-    "taxe": false
-  },
-  {
-    "id": "4L quebon 2% 58",
-    "name": "4L quebon lait 2% 58",
-    "num": 1,
-    "category": "lait 4L",
-    "product": "lait",
-    "price": 8.44,
-    "taxe": false
-  },
-  {
-    "id": "2L quebon homo 43",
-    "name": "2L quebon lait homo 43",
-    "num": 1,
-    "category": "lait 2L",
-    "product": "lait",
-    "price": 4.85,
-    "taxe": false
-  },
-  {
-    "id": "2L quebon 2% 46",
-    "name": "2L quebon lait 2% 46",
-    "num": 1,
-    "category": "lait 2L",
-    "product": "lait 2L",
-    "price": 4.85,
-    "taxe": false
-  },
-  {
-    "id": "1L quebon homo",
-    "name": "1L quebon lait homo",
-    "num": 1,
-    "category": "lait 1L",
-    "product": "lait",
-    "price": 2.64,
-    "taxe": false
-  },
-  {
-    "id": "1L quebon 2%",
-    "name": "1L quebon lait 2%",
-    "num": 1,
-    "category": "lait 1L",
-    "product": "lait",
-    "price": 4.85,
-    "taxe": false
-  },
-  {
     "id": "1L lactantia 56",
     "name": "1L lactantia lait 56",
     "num": 1,
@@ -977,7 +923,7 @@
     "num": 1,
     "category": "lait chocolat 1L",
     "product": "lait",
-    "price": 3.79,
+    "price": 3.99,
     "taxe": false
   },
   {
@@ -1173,7 +1119,7 @@
     "id": "boisson gaz 1b 710ml",
     "name": "boisson gaz 1b 710ml",
     "num": 1,
-    "category": "1 bouteille 16",
+    "category": "1 bouteille 17",
     "product": "boisson gaz",
     "price": 39,
     "taxe": false
@@ -1209,8 +1155,8 @@
     "id": "starbuck 1b 405ml",
     "name": "starbuck 1b 405ml",
     "num": 1,
-    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
     "price": 3.99,
     "taxe": true
   },
@@ -1218,8 +1164,8 @@
     "id": "starbuck 1b 281ml",
     "name": "starbuck 1b 281ml",
     "num": 1,
-    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "category": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+    "product": "caffÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
     "price": 2.99,
     "taxe": true
   },
@@ -2266,5 +2212,14 @@
     "category": "12 cannette 17",
     "num": 12,
     "product": "Beer"
+  },
+  {
+    "name": "boisson gaz 1b 355ml",
+    "price": 38,
+    "taxe": false,
+    "id": "boisson gaz 1b 355ml",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "boisson gaz"
   }
 ]
