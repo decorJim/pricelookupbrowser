@@ -1126,7 +1126,7 @@
   },
   {
     "id": "069000147702",
-    "name": "starbuck 1b 405ml",
+    "name": "starbuck Mocha 1b 405ml",
     "num": 1,
     "category": "Coffee",
     "product": "Coffee",
@@ -2169,7 +2169,7 @@
     "product": "1.75 no tax"
   },
   {
-    "name": "Gatorade petit",
+    "name": "Gatorade petit 1b 591ml",
     "price": 2.59,
     "taxe": true,
     "id": "Gatorade petit",
@@ -2178,7 +2178,7 @@
     "product": "Boisson"
   },
   {
-    "name": "Gatorade gros",
+    "name": "Gatorade gros 1b 710ml",
     "price": 3.39,
     "taxe": true,
     "id": "Gatorade gros",
@@ -2214,10 +2214,10 @@
     "product": "Fromage"
   },
   {
-    "name": "Vitamin Water 1b 591ml",
+    "name": "Vitamin Water Lemonade 1b 591ml",
     "price": 3.49,
     "taxe": true,
-    "id": "Vitamin Water 1b 591ml",
+    "id": "786162650078",
     "category": "Water",
     "num": 1,
     "product": "Water"
@@ -2271,7 +2271,7 @@
     "name": "Perrier petit Cannette Water 1c 330ml",
     "price": 2.59,
     "taxe": true,
-    "id": "Perrier petit Cannette Water 1c 330ml",
+    "id": "055000216593",
     "category": "1 cannette 17",
     "num": 1,
     "product": "Water"
@@ -2280,16 +2280,16 @@
     "name": "Perrier Water 1b 500ml",
     "price": 2.99,
     "taxe": true,
-    "id": "Perrier Water 1c 500ml",
+    "id": "055000216630",
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Water"
   },
   {
-    "name": "Perrier Water 1b 1.5L",
+    "name": "Perrier Water France 1b 1L",
     "price": 3.49,
     "taxe": true,
-    "id": "Perrier Water 1b 1.5L",
+    "id": "055000209816",
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Water"
@@ -2619,13 +2619,13 @@
     "product": "Beer"
   },
   {
-    "name": "Guru Zero 1c 355ml",
+    "name": "Guru Zero Wild Ice Pop 1c 355ml",
     "price": 4.25,
     "taxe": true,
-    "id": "701648010368",
+    "id": "701648010382",
     "category": "1 cannette 17",
     "num": 1,
-    "product": "Beer"
+    "product": "Energy drink"
   },
   {
     "name": "beach day every day Smash Sunny beach Lemonade 6c 355ml",
@@ -2743,5 +2743,77 @@
     "category": "4 cannette 17",
     "num": 4,
     "product": "Beer"
+  },
+  {
+    "name": "Jus Oasis 960ml",
+    "price": 2.99,
+    "taxe": false,
+    "id": "Jus oasis",
+    "category": "Jus",
+    "num": 1,
+    "product": "Jus"
+  },
+  {
+    "name": "S Pellegrino Water 1b 750ml",
+    "price": 3.49,
+    "taxe": true,
+    "id": "041508800129",
+    "category": "1 bouteille 17",
+    "num": 1,
+    "product": "Water"
+  },
+  {
+    "name": "Guru Zero Ruby Red Lemonade 1c 355ml",
+    "price": 4.25,
+    "taxe": true,
+    "id": "701648010351",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "Vitamin Water acai Blueberry Pomegranate 1b 591ml",
+    "price": 3.49,
+    "taxe": true,
+    "id": "786162650115",
+    "category": "Water",
+    "num": 1,
+    "product": "Water"
+  },
+  {
+    "name": "Snapple peach tea 1b 473ml",
+    "price": 2.39,
+    "taxe": true,
+    "id": "076183004449",
+    "category": "1 bouteille 17",
+    "num": 1,
+    "product": "Lemon tea"
+  },
+  {
+    "name": "Snapple Lemon tea 1b 473ml",
+    "price": 2.39,
+    "taxe": true,
+    "id": "076183004425",
+    "category": "1 bouteille 17",
+    "num": 1,
+    "product": "Lemon tea"
+  },
+  {
+    "name": "Peace Tea Franboise 1c 695ml",
+    "price": 2.49,
+    "taxe": true,
+    "id": "06766504",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Boisson"
+  },
+  {
+    "name": "Arizona Watermelon 1c 680ml",
+    "price": 2.49,
+    "taxe": true,
+    "id": "613008766856",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Boisson"
   }
 ]
