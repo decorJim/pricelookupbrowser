@@ -147,9 +147,9 @@
     "id": "062067382178",
     "name": "stella artois 1c 473ml",
     "num": 1,
-    "category": "1 canette 18",
+    "category": "1 canette 17",
     "product": "beer",
-    "price": 3.99,
+    "price": 4.25,
     "taxe": true
   },
   {
@@ -165,9 +165,9 @@
     "id": "062067382338",
     "name": "corona 1c 473ml",
     "num": 1,
-    "category": "1 canette 18",
+    "category": "1 canette 17",
     "product": "beer",
-    "price": 3.99,
+    "price": 4.25,
     "taxe": true
   },
   {
@@ -909,21 +909,12 @@
     "taxe": false
   },
   {
-    "id": "1L chocolate",
-    "name": "1L chocolate",
+    "id": "055872094015",
+    "name": "chocolate lait 1L",
     "num": 1,
-    "category": "lait chocolat 1L",
+    "category": "Lait",
     "product": "lait",
     "price": 3.99,
-    "taxe": false
-  },
-  {
-    "id": "473ml chocolate 37",
-    "name": "473ml chocolate 37",
-    "num": 1,
-    "category": "lait chocolat 473ml",
-    "product": "37",
-    "price": 2.98,
     "taxe": false
   },
   {
@@ -936,12 +927,12 @@
     "taxe": false
   },
   {
-    "id": "10% petit creme lait",
-    "name": "10% petit creme lait",
+    "id": "055872220575",
+    "name": "Quebon 10% creme 473",
     "num": 1,
     "category": "creme",
     "product": "lait",
-    "price": 2.45,
+    "price": 4.89,
     "taxe": false
   },
   {
@@ -2815,5 +2806,23 @@
     "category": "1 cannette 17",
     "num": 1,
     "product": "Boisson"
+  },
+  {
+    "name": "Chocolat single pack",
+    "price": 2.09,
+    "taxe": true,
+    "id": "Chocolat single pack",
+    "category": "Chocolat",
+    "num": 1,
+    "product": "Chocolat"
+  },
+  {
+    "name": "chocolate lait 473ml",
+    "price": 2.59,
+    "taxe": true,
+    "id": "055872183016",
+    "category": "Lait",
+    "num": 1,
+    "product": "37"
   }
 ]
