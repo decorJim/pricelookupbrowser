@@ -36,7 +36,7 @@
     "taxe": true
   },
   {
-    "id": "cors light 1c 355ml",
+    "id": "056327183230",
     "name": "coors light 1c 355ml",
     "num": 1,
     "category": "1 canette 17",
@@ -144,7 +144,7 @@
     "taxe": true
   },
   {
-    "id": "stella artois 1c 473ml",
+    "id": "062067382178",
     "name": "stella artois 1c 473ml",
     "num": 1,
     "category": "1 canette 18",
@@ -153,7 +153,7 @@
     "taxe": true
   },
   {
-    "id": "hoegaarden 1c 500ml",
+    "id": "786150001974",
     "name": "hoegaarden 1c 500ml",
     "num": 1,
     "category": "1 canette 18",
@@ -162,7 +162,7 @@
     "taxe": true
   },
   {
-    "id": "corona 1c 473ml",
+    "id": "062067382338",
     "name": "corona 1c 473ml",
     "num": 1,
     "category": "1 canette 18",
@@ -216,7 +216,7 @@
     "taxe": true
   },
   {
-    "id": "smirnoff 1c 473ml",
+    "id": "082000773344",
     "name": "smirnoff 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -234,16 +234,16 @@
     "taxe": true
   },
   {
-    "id": "bleue dry 1c 740ml",
+    "id": "062067307706",
     "name": "bleue dry 1c 740ml",
     "num": 1,
     "category": "1 canette 17",
-    "product": "beer",
+    "product": "82 - 5$",
     "price": 4.26,
     "taxe": true
   },
   {
-    "id": "bleue dry 2c 740ml",
+    "id": "062067307706",
     "name": "bleue dry 2c 740ml",
     "num": 2,
     "category": "2 canette 17",
@@ -252,7 +252,7 @@
     "taxe": true
   },
   {
-    "id": "budweiser 1c 740ml",
+    "id": "062067335709",
     "name": "budweiser 1c 740ml",
     "num": 1,
     "category": "1 canette 17",
@@ -261,7 +261,7 @@
     "taxe": true
   },
   {
-    "id": "budweiser 2c 740ml",
+    "id": "062067335709",
     "name": "budweiser 2c 740ml",
     "num": 2,
     "category": "2 canette 17",
@@ -270,16 +270,16 @@
     "taxe": true
   },
   {
-    "id": "busch 1c 740ml",
+    "id": "062067318702",
     "name": "busch 1c 740ml",
     "num": 1,
     "category": "1 canette 17",
-    "product": "beer",
+    "product": "82 - 5$",
     "price": 4.26,
     "taxe": true
   },
   {
-    "id": "busch 2c 740ml",
+    "id": "062067318702",
     "name": "busch 2c 740ml",
     "num": 1,
     "category": "2 canette 17",
@@ -414,12 +414,12 @@
     "taxe": true
   },
   {
-    "id": "la fin du monde unibroue 4c 473ml",
+    "id": "056910054725",
     "name": "la fin du monde unibroue 4c 473ml",
     "num": 4,
-    "category": "4 canette 18",
+    "category": "4 canette 17",
     "product": "beer",
-    "price": 15.49,
+    "price": 16.79,
     "taxe": true
   },
   {
@@ -1017,7 +1017,7 @@
     "taxe": false
   },
   {
-    "id": "NO2 1c 473ml",
+    "id": "815154020251",
     "name": "NOS 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1035,7 +1035,7 @@
     "taxe": true
   },
   {
-    "id": "rockstar 1c 473ml",
+    "id": "818094001014",
     "name": "rockstar 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1044,7 +1044,7 @@
     "taxe": true
   },
   {
-    "id": "monster 1c 473ml",
+    "id": "070847002901",
     "name": "monster 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1053,7 +1053,7 @@
     "taxe": true
   },
   {
-    "id": "monster 2c 473ml",
+    "id": "070847002901",
     "name": "monster 2c 473ml",
     "num": 2,
     "category": "2 canette 17",
@@ -1272,7 +1272,7 @@
     "name": "busch ice 2c 740ml",
     "price": 7.99,
     "taxe": true,
-    "id": "busch ice 2c 740ml",
+    "id": "062067377631",
     "category": "2 canette 17",
     "num": 2,
     "product": "Beer"
@@ -1335,7 +1335,7 @@
     "name": "bleue 1c 740ml",
     "price": 5.11,
     "taxe": true,
-    "id": "bleue 1c 740ml",
+    "id": "062067351709",
     "category": "1 cannette 17",
     "num": 1,
     "product": "Beer"
@@ -1344,7 +1344,7 @@
     "name": "bleue 2c 740ml",
     "price": 8.99,
     "taxe": true,
-    "id": "bleue 2c 740ml",
+    "id": "062067351709",
     "category": "2 cannette 17",
     "num": 2,
     "product": "Beer"
@@ -1353,7 +1353,7 @@
     "name": "Michelob Ultra 1c 740ml",
     "price": 5.11,
     "taxe": true,
-    "id": "Michelob Ultra 1c 740ml",
+    "id": "062067426148",
     "category": "1 cannette 17",
     "num": 1,
     "product": "Beer"
@@ -1524,16 +1524,16 @@
     "name": "budlight 1c 740ml",
     "price": 5.11,
     "taxe": true,
-    "id": "budlight 1c 740ml",
+    "id": "062067567704",
     "category": "1 cannette 17",
     "num": 1,
-    "product": "Beer"
+    "product": "83 "
   },
   {
     "name": "budlight 2c 740ml",
     "price": 8.99,
     "taxe": true,
-    "id": "budlight 2c 740ml",
+    "id": "062067567704",
     "category": "2 cannette 17",
     "num": 2,
     "product": "Beer"
@@ -2208,7 +2208,7 @@
     "name": "NOS 2c 473ml",
     "price": 6.49,
     "taxe": true,
-    "id": "NOS 2c 473ml",
+    "id": "815154020251",
     "category": "2 cannette 17",
     "num": 2,
     "product": "energy drink"
@@ -2262,7 +2262,7 @@
     "name": "FIJI Big Water 1b 1.5L",
     "price": 4.29,
     "taxe": true,
-    "id": "FIJI Water 1b 1.5L",
+    "id": "632565000234",
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Water"
@@ -2271,7 +2271,7 @@
     "name": "FIJI Small Water 1b 500ml",
     "price": 2.39,
     "taxe": true,
-    "id": "FIJI Small Water 1b 500ml",
+    "id": "632565000159",
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Water"
@@ -2302,5 +2302,113 @@
     "category": "1 bouteille 17",
     "num": 1,
     "product": "Water"
+  },
+  {
+    "name": "ipa goose island 1c 473ml",
+    "price": 4.39,
+    "taxe": true,
+    "id": "062067312359",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Sapporo 1c 500ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "056910605002",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "heineken 1c 710ml",
+    "price": 6.82,
+    "taxe": true,
+    "id": "072890001375",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "smirnoff fusion 1c 473ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "082000791683",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "smirnoff Berry Blast 1c 473ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "082000786153",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "la fin du monde unibroue 1c 473ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "056910054718",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Ce nest pas la fin du monde unibroue 4c 473ml",
+    "price": 16.79,
+    "taxe": true,
+    "id": "056910783144",
+    "category": "4 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Trois Pistole unibroue 1c 473ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "056910094714",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "Neipa unibroue 1c 473ml",
+    "price": 4.69,
+    "taxe": true,
+    "id": "056910834716",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "busch ice 1c 740ml",
+    "price": 4.26,
+    "taxe": true,
+    "id": "062067377631",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "busch max ice 1c 740ml",
+    "price": 4.26,
+    "taxe": true,
+    "id": "062067427817",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "bleue dry 1b 1.18L",
+    "price": 7.99,
+    "taxe": true,
+    "id": "062067914812",
+    "category": "1 bouteille 18",
+    "num": 1,
+    "product": "Beer"
   }
 ]
