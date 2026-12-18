@@ -2464,5 +2464,59 @@
     "category": "1 cannette 17",
     "num": 1,
     "product": "Energy drink"
+  },
+  {
+    "name": "bleue dry 7.1% 1c 740ml",
+    "price": 4.26,
+    "taxe": true,
+    "id": "062067851704",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "82 - 5$"
+  },
+  {
+    "name": "bleue dry 10.1% 1c 740ml",
+    "price": 4.26,
+    "taxe": true,
+    "id": "062067382567",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "82 - 5$"
+  },
+  {
+    "name": "bleue dry 8.1% 1c 740ml",
+    "price": 4.26,
+    "taxe": true,
+    "id": "062067382550",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "82 - 5$"
+  },
+  {
+    "name": "bleue dry 7.1% 2c 740ml",
+    "price": 7.99,
+    "taxe": true,
+    "id": "062067851704",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Beer"
+  },
+  {
+    "name": "bleue dry 8.1% 2c 740ml",
+    "price": 7.99,
+    "taxe": true,
+    "id": "062067382550",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Beer"
+  },
+  {
+    "name": "bleue dry 10.1% 2c 740ml",
+    "price": 7.99,
+    "taxe": true,
+    "id": "062067382567",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Beer"
   }
 ]
