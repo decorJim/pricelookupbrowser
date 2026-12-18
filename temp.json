@@ -272,7 +272,7 @@
   {
     "id": "062067318702",
     "name": "busch 2c 740ml",
-    "num": 1,
+    "num": 2,
     "category": "2 canette 17",
     "product": "beer",
     "price": 7.99,
@@ -749,8 +749,8 @@
   {
     "id": "062067423307",
     "name": "budlight chelada 12c 355ml",
-    "num": 6,
-    "category": "6 canette 17",
+    "num": 12,
+    "category": "12 canette 17",
     "product": "beer",
     "price": 24.99,
     "taxe": true
@@ -1309,7 +1309,7 @@
     "price": 10.99,
     "taxe": true,
     "id": "062067424748",
-    "category": "1 cannette 17",
+    "category": "6 cannette 17",
     "num": 6,
     "product": "Beer"
   },
@@ -1364,7 +1364,7 @@
     "taxe": true,
     "id": "062067376764",
     "category": "4 cannette 17",
-    "num": 1,
+    "num": 4,
     "product": "Beer"
   },
   {
@@ -2354,7 +2354,7 @@
     "taxe": true,
     "id": "056910783144",
     "category": "4 cannette 17",
-    "num": 1,
+    "num": 4,
     "product": "Beer"
   },
   {
