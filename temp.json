@@ -342,12 +342,12 @@
     "taxe": true
   },
   {
-    "id": "lacroix 4c 355ml",
-    "name": "lacroix 4c 355ml",
+    "id": "876976003525",
+    "name": "lacroix Original 4c 355ml",
     "num": 4,
-    "category": "4 canette 18",
+    "category": "4 canette 17",
     "product": "beer",
-    "price": 11.99,
+    "price": 15.99,
     "taxe": true
   },
   {
@@ -837,12 +837,12 @@
     "taxe": true
   },
   {
-    "id": "white claw 6c 355ml",
-    "name": "white claw 6c 355ml",
+    "id": "848819000299",
+    "name": "white claw Lime Naturel 6c 355ml",
     "num": 6,
-    "category": "6 canette 16",
+    "category": "6 canette 17",
     "product": "beer",
-    "price": 15.49,
+    "price": 15.99,
     "taxe": true
   },
   {
@@ -2652,6 +2652,96 @@
     "id": "062067427459",
     "category": "6 cannette 17",
     "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "SVNS Hard 6c 355ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067421891",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Palm Bay Rainbow Twist 6c 355ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067384486",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "SVNS Hard Peach Sangria 6c 355ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067427596",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "SVNS Hard Lemonade 6c 355ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067421907",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "beach day every day Blue Lemonade 6c 355ml",
+    "price": 14.49,
+    "taxe": true,
+    "id": "062067422560",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Entre deux saisons unibroue 4c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056910796083",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "Sapporo 6c 355ml",
+    "price": 12.99,
+    "taxe": true,
+    "id": "056910601066",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "white claw Black Cherry 6c 355ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "848819000275",
+    "category": "6 cannette 17",
+    "num": 6,
+    "product": "Beer"
+  },
+  {
+    "name": "Trois Pistole unibroue 4c 473ml",
+    "price": 15.99,
+    "taxe": true,
+    "id": "056910094738",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "Cosmo Canneberges Agrumes 4c 355ml",
+    "price": 10.99,
+    "taxe": true,
+    "id": "817217000521",
+    "category": "4 cannette 17",
+    "num": 4,
     "product": "Beer"
   }
 ]
