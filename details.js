@@ -23,7 +23,12 @@ function getDetails() {
 
     if (!addingProduct && pendingVisit !== null && pendingVisit === selection) {
         const recent = JSON.parse(sessionStorage.getItem("recentProductPrices") || "[]");
-        recent.unshift({ name: product.name?.trim() || product.id, price: product.price });
+        recent.unshift({
+            name: product.name?.trim() || product.id,
+            price: product.price,
+            category: product.category ?? "",
+            product: product.product ?? "",
+        });
         sessionStorage.setItem("recentProductPrices", JSON.stringify(recent.slice(0, 10)));
     }
 
