@@ -918,39 +918,12 @@
     "taxe": false
   },
   {
-    "id": "10% gros creme lait",
-    "name": "10% gros creme lait",
-    "num": 1,
-    "category": "creme",
-    "product": "lait",
-    "price": 3.99,
-    "taxe": false
-  },
-  {
     "id": "055872220575",
     "name": "Quebon 10% creme 473",
     "num": 1,
     "category": "creme",
     "product": "lait",
     "price": 4.89,
-    "taxe": false
-  },
-  {
-    "id": "15% gros creme lait",
-    "name": "15% gros creme lait",
-    "num": 1,
-    "category": "creme",
-    "product": "lait",
-    "price": 3.99,
-    "taxe": false
-  },
-  {
-    "id": "15% petit creme lait",
-    "name": "15% petit creme lait",
-    "num": 1,
-    "category": "creme",
-    "product": "lait",
-    "price": 2.45,
     "taxe": false
   },
   {
@@ -2824,5 +2797,41 @@
     "category": "Lait",
     "num": 1,
     "product": "37"
+  },
+  {
+    "name": "Oatbox Avoine 946 ml",
+    "price": 5.89,
+    "taxe": false,
+    "id": "836665000716",
+    "category": "Lait",
+    "num": 1,
+    "product": "Lait"
+  },
+  {
+    "name": "Fromage Mozza",
+    "price": 8.49,
+    "taxe": false,
+    "id": "06853428",
+    "category": "Fromage",
+    "num": 1,
+    "product": "Fromage"
+  },
+  {
+    "name": "Fromage Cheddar",
+    "price": 8.49,
+    "taxe": false,
+    "id": "06853525",
+    "category": "Fromage",
+    "num": 1,
+    "product": "Fromage"
+  },
+  {
+    "name": "Fromage cheddar Slices Tranches",
+    "price": 7.49,
+    "taxe": false,
+    "id": "068200877808",
+    "category": "Fromage",
+    "num": 1,
+    "product": "Fromage"
   }
 ]
