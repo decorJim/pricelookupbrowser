@@ -999,7 +999,7 @@
     "taxe": true
   },
   {
-    "id": "070847002901",
+    "id": "070847811190",
     "name": "monster 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1008,7 +1008,7 @@
     "taxe": true
   },
   {
-    "id": "070847002901",
+    "id": "070847811190",
     "name": "monster 2c 473ml",
     "num": 2,
     "category": "2 canette 17",
@@ -1103,7 +1103,7 @@
     "num": 1,
     "category": "petit chips",
     "product": "chips",
-    "price": 2.49,
+    "price": 2.69,
     "taxe": true
   },
   {
@@ -2130,7 +2130,7 @@
     "id": "boisson gaz 1b 355ml",
     "category": "1 cannette 17",
     "num": 1,
-    "product": "1.75 no tax"
+    "product": "37"
   },
   {
     "name": "Gatorade petit 1b 591ml",
@@ -2796,7 +2796,7 @@
     "id": "055872183016",
     "category": "Lait",
     "num": 1,
-    "product": "37"
+    "product": "36"
   },
   {
     "name": "Oatbox Avoine 946 ml",
@@ -2833,5 +2833,131 @@
     "category": "Fromage",
     "num": 1,
     "product": "Fromage"
+  },
+  {
+    "name": "monster Sans sucre 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847002901",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Sans sucre 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847002901",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Local 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847811251",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Local 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847811251",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Punch 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847029724",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Punch 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847029724",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Zero Ultra 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847015208",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Zero Ultra 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847015208",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Java mean bean 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847813064",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Java mean bean 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847813064",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Java Caramel Sale 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847027249",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Java Caramel Sale 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847027249",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Peche Vive 1c 473ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "070847890720",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "monster Peche Vive 2c 473ml",
+    "price": 6.49,
+    "taxe": true,
+    "id": "070847890720",
+    "category": "2 cannette 17",
+    "num": 2,
+    "product": "Energy drink"
   }
 ]
