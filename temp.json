@@ -9,7 +9,7 @@
     "taxe": true
   },
   {
-    "id": "busch ice 1c 355ml",
+    "id": "062067811340",
     "name": "busch ice 1c 355ml",
     "num": 1,
     "category": "1 canette 17",
@@ -117,7 +117,7 @@
     "taxe": true
   },
   {
-    "id": "blue ribbon 1c 473ml",
+    "id": "056910403516",
     "name": "blue ribbon 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -126,7 +126,7 @@
     "taxe": true
   },
   {
-    "id": "budweiser 1c 473ml",
+    "id": "062067335358",
     "name": "budweiser 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -135,7 +135,7 @@
     "taxe": true
   },
   {
-    "id": "budlight 1c 473ml",
+    "id": "062067567353",
     "name": "budlight 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -711,21 +711,21 @@
     "taxe": true
   },
   {
-    "id": "budweiser 6c 355ml",
+    "id": "062067335341",
     "name": "budweiser 6c 355ml",
     "num": 6,
     "category": "6 canette 16",
-    "product": "beer",
-    "price": 72,
+    "product": "72",
+    "price": 13.99,
     "taxe": true
   },
   {
-    "id": "budlight 6c 355ml",
+    "id": "062067567346",
     "name": "budlight 6c 355ml",
     "num": 6,
     "category": "6 canette 16",
-    "product": "beer",
-    "price": 72,
+    "product": "72",
+    "price": 13.99,
     "taxe": true
   },
   {
@@ -1026,8 +1026,8 @@
     "taxe": true
   },
   {
-    "id": "redrain 1c 473ml",
-    "name": "redrain 1c 473ml",
+    "id": "061500122531",
+    "name": "redrain 1c 355ml",
     "num": 1,
     "category": "1 canette 17",
     "product": "energy drink",
@@ -1062,7 +1062,7 @@
     "taxe": true
   },
   {
-    "id": "redbull 1c 250ml",
+    "id": "180854000101",
     "name": "redbull 1c 250ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1071,7 +1071,7 @@
     "taxe": true
   },
   {
-    "id": "redbull 1c 355ml",
+    "id": "180854000507",
     "name": "redbull 1c 355ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1080,7 +1080,7 @@
     "taxe": true
   },
   {
-    "id": "redbull 1c 473ml",
+    "id": "180854000774",
     "name": "redbull 1c 473ml",
     "num": 1,
     "category": "1 canette 17",
@@ -1452,7 +1452,7 @@
     "name": "Michelob Ultra 6c 473ml",
     "price": 14.99,
     "taxe": true,
-    "id": "Michelob Ultra 6c 473ml",
+    "id": "062067547539",
     "category": "6 cannette 17",
     "num": 6,
     "product": "Beer"
@@ -2199,7 +2199,7 @@
     "name": "redbull 2c 250ml",
     "price": 6.49,
     "taxe": true,
-    "id": "redbull 2c 250ml",
+    "id": "180854000101",
     "category": "2 cannette 17",
     "num": 2,
     "product": "energy drink"
@@ -2410,5 +2410,59 @@
     "category": "1 bouteille 18",
     "num": 1,
     "product": "Beer"
+  },
+  {
+    "name": "redbull Sugar Free 1c 473ml",
+    "price": 4.99,
+    "taxe": true,
+    "id": "180854000811",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "energy drink"
+  },
+  {
+    "name": "blue ribbon 5.9% 1c 473ml",
+    "price": 3.19,
+    "taxe": true,
+    "id": "056910406418",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Beer"
+  },
+  {
+    "name": "blue ribbon 5.9% 4c 473ml",
+    "price": 11.49,
+    "taxe": true,
+    "id": "056910406449",
+    "category": "4 cannette 17",
+    "num": 4,
+    "product": "Beer"
+  },
+  {
+    "name": "Guru 1c 250ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "701648010115",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "redbull Summer edition 1c 250ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "629071002074",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
+  },
+  {
+    "name": "redbull Sugar Free 1c 250ml",
+    "price": 3.39,
+    "taxe": true,
+    "id": "180854000309",
+    "category": "1 cannette 17",
+    "num": 1,
+    "product": "Energy drink"
   }
 ]
