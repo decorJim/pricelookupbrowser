@@ -91,9 +91,18 @@ function setupPriceHistory() {
     toggle.addEventListener("click", () => {
         if (panel.hidden) {
             const recent = JSON.parse(sessionStorage.getItem("recentProductPrices") || "[]");
-            const items = recent.map(({ name, price }) => {
+            const items = recent.map(({ name, price, category, product }) => {
                 const item = document.createElement("li");
-                item.textContent = name + " · " + (Number.isFinite(price) ? priceFormat.format(price) : "Price unavailable");
+                const catalogProduct = category === undefined || product === undefined
+                    ? array.find(row => (row.name?.trim() || row.id) === name)
+                    : undefined;
+                const displayPrice = Number.isFinite(price) ? priceFormat.format(price) : "Price unavailable";
+                item.textContent = [
+                    name,
+                    displayPrice,
+                    category ?? catalogProduct?.category,
+                    product ?? catalogProduct?.product,
+                ].filter(Boolean).join(" · ");
                 return item;
             });
             list.replaceChildren(...items);
