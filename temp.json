@@ -1107,105 +1107,6 @@
     "taxe": true
   },
   {
-    "id": "doritos chips gros 1s",
-    "name": "doritos chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "tostitos chips gros 1s",
-    "name": "tostitos chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "Miss Vickies chips gros 1s",
-    "name": "Miss Vickies chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "Rold Gold chips gros 1s",
-    "name": "Rold Gold chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "Smartfood chips gros 1s",
-    "name": "Smartfood chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "Cheetos chips gros 1s",
-    "name": "Cheetos chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 5.99,
-    "taxe": true
-  },
-  {
-    "id": "Lays chips gros 1s",
-    "name": "Lays chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 4.79,
-    "taxe": true
-  },
-  {
-    "id": "Ruffles chips gros 1s",
-    "name": "Ruffles chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 4.79,
-    "taxe": true
-  },
-  {
-    "id": "Munchos chips gros 1s",
-    "name": "Munchos chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 4.79,
-    "taxe": true
-  },
-  {
-    "id": "Sun chips gros 1s",
-    "name": "Sun chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 4.79,
-    "taxe": true
-  },
-  {
-    "id": "Fritos chips gros 1s",
-    "name": "Fritos chips gros 1s",
-    "num": 1,
-    "category": "gros chips",
-    "product": "chips",
-    "price": 4.79,
-    "taxe": true
-  },
-  {
     "id": "pot sauce Tostitos Salsa",
     "name": "pot sauce Tostitos Salsa",
     "num": 1,
@@ -2959,5 +2860,41 @@
     "category": "2 cannette 17",
     "num": 2,
     "product": "Energy drink"
+  },
+  {
+    "name": "Chips Big Standard",
+    "price": 5.65,
+    "taxe": true,
+    "id": "Chips Big Standard",
+    "category": "Chips",
+    "num": 1,
+    "product": "Chips"
+  },
+  {
+    "name": "Chips Big YUM YUM standard",
+    "price": 3.99,
+    "taxe": true,
+    "id": "Chips big YUM YUM standard",
+    "category": "Chips",
+    "num": 1,
+    "product": "Chips"
+  },
+  {
+    "name": "Chips Big YUM YUM tag",
+    "price": 4.69,
+    "taxe": true,
+    "id": "Chips Big YUM YUM tag",
+    "category": "Chips",
+    "num": 1,
+    "product": "Chips"
+  },
+  {
+    "name": "Chips Big Pringle",
+    "price": 4.99,
+    "taxe": true,
+    "id": "Chips Big Pringle",
+    "category": "Chips",
+    "num": 1,
+    "product": "Chips"
   }
 ]
