@@ -61,9 +61,9 @@ function getProductVolumes(product) {
 
 function setupVolumeShortcuts() {
     const container = document.getElementById("volume-shortcuts");
-    const hiddenVolumes = new Set(["405ml", "440ml", "591ml", "680ml", "695ml", "750ml", "960ml"]);
+    const shortcutVolumes = new Set(["250ml", "330ml", "355ml", "473ml", "500ml", "710ml", "740ml"]);
     const volumes = [...new Set(array.flatMap(getProductVolumes))]
-        .filter(volume => !hiddenVolumes.has(volume));
+        .filter(volume => shortcutVolumes.has(volume));
     volumes.sort((a, b) => parseFloat(a) - parseFloat(b));
 
     for (const volume of volumes) {
