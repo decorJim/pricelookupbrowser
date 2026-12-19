@@ -878,7 +878,7 @@
     "num": 1,
     "category": "lait 1L",
     "product": "lait",
-    "price": 3.5,
+    "price": 3.69,
     "taxe": false
   },
   {
@@ -887,7 +887,7 @@
     "num": 1,
     "category": "lait 2L",
     "product": "lait",
-    "price": 5.75,
+    "price": 6.25,
     "taxe": false
   },
   {
